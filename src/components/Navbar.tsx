@@ -24,24 +24,24 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-8 py-5">
-        <a href="#" className="font-display text-2xl font-bold tracking-tight text-text-primary">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
+        <a href="#" className="font-display text-xl font-bold tracking-tight text-text-primary">
           FURIX<span className="text-accent-cyan">.</span>AI
         </a>
 
-        <div className="hidden items-center gap-10 md:flex">
+        <div className="hidden items-center gap-8 md:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-base text-text-secondary transition-colors hover:text-text-primary"
+              className="text-sm text-text-secondary transition-colors hover:text-text-primary"
             >
               {link.label}
             </a>
           ))}
           <a
             href="#cta"
-            className="rounded-lg border border-accent-cyan/30 bg-accent-cyan/10 px-6 py-2.5 text-base font-medium text-accent-cyan transition-all hover:bg-accent-cyan/20"
+            className="rounded-lg border border-accent-cyan/30 bg-accent-cyan/10 px-5 py-2 text-sm font-medium text-accent-cyan transition-all hover:bg-accent-cyan/20"
           >
             Request Early Access
           </a>

@@ -28,34 +28,34 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: [0.21, 0.47, 0.32, 0.98] }}
           className="max-w-3xl"
         >
-          <div className="mb-6 inline-block rounded-full border border-accent-cyan/20 bg-accent-cyan/5 px-5 py-2">
-            <span className="font-mono text-sm tracking-wider text-accent-cyan">
+          <div className="mb-5 inline-block rounded-full border border-accent-cyan/20 bg-accent-cyan/5 px-4 py-1.5">
+            <span className="font-mono text-xs tracking-wider text-accent-cyan">
               AI-POWERED CYBERSECURITY
             </span>
           </div>
 
-          <h1 className="font-display text-6xl font-bold leading-[1.05] tracking-tight text-text-primary md:text-8xl lg:text-[6.5rem]">
+          <h1 className="font-display text-5xl font-bold leading-[1.08] tracking-tight text-text-primary md:text-6xl lg:text-7xl">
             Your Network Sees Threats.{" "}
             <span className="text-accent-cyan glow-cyan-text">
               We See Through Them.
             </span>
           </h1>
 
-          <p className="mt-8 max-w-xl text-xl leading-relaxed text-text-secondary md:text-2xl">
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-text-secondary">
             Agentless scanning. Autonomous AI. From first scan to full
             protection in minutes, not months.
           </p>
 
-          <div className="mt-12 flex flex-col gap-4 sm:flex-row">
+          <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <a
               href="#cta"
-              className="inline-flex items-center justify-center rounded-lg bg-accent-cyan px-8 py-4 text-lg font-semibold text-bg-primary transition-all hover:shadow-[0_0_40px_rgba(0,240,255,0.3)]"
+              className="inline-flex items-center justify-center rounded-lg bg-accent-cyan px-6 py-3 text-base font-semibold text-bg-primary transition-all hover:shadow-[0_0_30px_rgba(0,240,255,0.3)]"
             >
               Request Early Access
             </a>
             <a
               href="#how-it-works"
-              className="inline-flex items-center justify-center rounded-lg border border-border-custom px-8 py-4 text-lg font-medium text-text-secondary transition-all hover:border-text-secondary hover:text-text-primary"
+              className="inline-flex items-center justify-center rounded-lg border border-border-custom px-6 py-3 text-base font-medium text-text-secondary transition-all hover:border-text-secondary hover:text-text-primary"
             >
               See How It Works
             </a>
