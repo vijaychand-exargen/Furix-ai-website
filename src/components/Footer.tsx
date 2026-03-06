@@ -1,0 +1,42 @@
+export default function Footer() {
+  return (
+    <footer className="border-t border-border-custom/50 py-14">
+      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-8 md:flex-row">
+        <div>
+          <span className="font-display text-xl font-bold text-text-primary">
+            FURIX<span className="text-accent-cyan">.</span>AI
+          </span>
+        </div>
+
+        <div className="flex items-center gap-8">
+          <a
+            href="mailto:hello@furix.ai"
+            className="text-base text-text-secondary transition-colors hover:text-text-primary"
+          >
+            hello@furix.ai
+          </a>
+          <a
+            href="https://twitter.com/furixai"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-base text-text-secondary transition-colors hover:text-text-primary"
+          >
+            Twitter
+          </a>
+          <a
+            href="https://linkedin.com/company/furixai"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-base text-text-secondary transition-colors hover:text-text-primary"
+          >
+            LinkedIn
+          </a>
+        </div>
+
+        <p className="text-sm text-text-secondary/50">
+          &copy; {new Date().getFullYear()} Furix AI. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  );
+}
