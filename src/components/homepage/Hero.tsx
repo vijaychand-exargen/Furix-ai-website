@@ -26,7 +26,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.21, 0.47, 0.32, 0.98] }}
-          className="max-w-3xl"
+          className="max-w-2xl"
         >
           <div className="mb-5 inline-block rounded-full border border-accent-cyan/20 bg-accent-cyan/5 px-4 py-1.5">
             <span className="font-mono text-xs tracking-wider text-accent-cyan">

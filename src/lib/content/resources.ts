@@ -335,9 +335,9 @@ export const customerStories: ContentListingContent = {
       date: "2025-09-10",
     },
     {
-      title: "Indian NBFC Achieves RBI CSCRF Compliance in 90 Days",
-      description: "A non-banking financial company used Furix AI to rapidly achieve compliance with RBI cybersecurity mandates.",
-      href: "/resources/customer-stories/nbfc-rbi-cscrf",
+      title: "Financial Services Firm Achieves COBIT Governance in 90 Days",
+      description: "A mid-market financial services firm used Furix AI to rapidly implement COBIT governance controls across their IT organization.",
+      href: "/resources/customer-stories/financial-firm-cobit",
       category: "Financial Services",
       date: "2025-08-22",
     },

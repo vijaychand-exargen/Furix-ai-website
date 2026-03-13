@@ -98,7 +98,7 @@ export const pricingFAQ: FAQItem[] = [
   {
     question: "What compliance frameworks are included?",
     answer:
-      "Starter includes CIS v8.1, PCI-DSS 4.0, ISO 27001, NIST CSF 2.0, and SOC 2. Professional adds HIPAA, GDPR, SOX, CMMC, FedRAMP, DORA, NIS2, CERT-In, RBI CSCRF, and SEBI. Enterprise includes all of these plus custom framework mapping.",
+      "Starter includes CIS v8.1, PCI-DSS 4.0, ISO 27001, NIST CSF 2.0, and SOC 2. Professional adds HIPAA, GDPR, SOX, CMMC, FedRAMP, DORA, NIS2, COBIT, CCPA, and CSPM. Enterprise includes all of these plus custom framework mapping.",
   },
   {
     question: "How does auto-remediation work?",

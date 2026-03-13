@@ -83,13 +83,15 @@ export const DIFFERENTIATORS = [
 ] as const;
 
 export const COMPLIANCE_FRAMEWORKS = [
-  "CIS v8.1",
-  "PCI-DSS 4.0",
-  "ISO 27001",
-  "NIST CSF 2.0",
-  "RBI CSCRF",
-  "SEBI",
+  "GDPR",
+  "CMMC",
+  "COBIT",
+  "CCPA",
+  "CSPM",
   "SOC 2",
+  "NIST CSF 2.0",
+  "ISO 27001",
+  "PCI-DSS 4.0",
 ] as const;
 
 export const NAV_LINKS = [
