@@ -25,6 +25,10 @@ export const metadata: Metadata = {
   title: "Furix AI - AI-Powered Cybersecurity Platform",
   description:
     "Agentless vulnerability scanning with autonomous AI agents. Deploy in minutes. Context-aware risk scoring. Automated compliance mapping.",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
   openGraph: {
     title: "Furix AI",
     description: "AI-Powered Cybersecurity That Thinks Like an Attacker",
