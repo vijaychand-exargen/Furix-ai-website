@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { NAV_LINKS } from "@/lib/constants";
 
 export default function Navbar() {
@@ -25,8 +26,15 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-        <a href="#" className="font-display text-xl font-bold tracking-tight text-text-primary">
-          FURIX<span className="text-accent-cyan">.</span>AI
+        <a href="#" className="flex items-center">
+          <Image
+            src="/furix-logo-new.jpeg"
+            alt="Furix AI"
+            width={160}
+            height={53}
+            className="h-[88px] w-auto mix-blend-lighten"
+            priority
+          />
         </a>
 
         <div className="hidden items-center gap-8 md:flex">

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { FOOTER_SECTIONS } from "@/lib/navigation";
 
 export default function FooterExpanded() {
@@ -9,8 +10,14 @@ export default function FooterExpanded() {
         <div className="grid gap-12 md:grid-cols-6">
           {/* Brand */}
           <div className="md:col-span-1">
-            <Link href="/" className="font-display text-xl font-bold text-text-primary">
-              FURIX<span className="text-accent-cyan">.</span>AI
+            <Link href="/" className="inline-block">
+              <Image
+                src="/furix-logo-new.jpeg"
+                alt="Furix AI"
+                width={160}
+                height={53}
+                className="h-10 w-auto mix-blend-lighten"
+              />
             </Link>
             <p className="mt-3 text-sm text-text-secondary">
               AI-powered cybersecurity that thinks like an attacker.

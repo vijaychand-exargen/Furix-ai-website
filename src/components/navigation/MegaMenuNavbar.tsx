@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { MEGA_MENU, UTILITY_LINKS } from "@/lib/navigation";
@@ -53,9 +54,16 @@ export default function MegaMenuNavbar() {
         }`}
         onMouseLeave={handleMouseLeave}
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-          <Link href="/" className="font-display text-xl font-bold tracking-tight text-text-primary">
-            FURIX<span className="text-accent-cyan">.</span>AI
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-2 py-4 lg:px-4">
+          <Link href="/" className="flex items-center -ml-2">
+            <Image
+              src="/furix-logo-new.jpeg"
+              alt="Furix AI"
+              width={160}
+              height={53}
+              className="h-[88px] w-auto mix-blend-lighten"
+              priority
+            />
           </Link>
 
           {/* Desktop Nav */}
@@ -68,10 +76,10 @@ export default function MegaMenuNavbar() {
               >
                 <Link
                   href={item.href}
-                  className={`flex items-center gap-1 rounded-lg px-3 py-2 text-sm transition-colors ${
+                  className={`flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                     activeMenu === item.label || pathname.startsWith(item.href)
-                      ? "text-text-primary"
-                      : "text-text-secondary hover:text-text-primary"
+                      ? "text-white"
+                      : "text-text-secondary hover:text-white"
                   }`}
                 >
                   {item.label}
@@ -88,10 +96,10 @@ export default function MegaMenuNavbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded-lg px-3 py-2 text-sm transition-colors ${
+                className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                   pathname === link.href
-                    ? "text-text-primary"
-                    : "text-text-secondary hover:text-text-primary"
+                    ? "text-white"
+                    : "text-text-secondary hover:text-white"
                 }`}
               >
                 {link.label}

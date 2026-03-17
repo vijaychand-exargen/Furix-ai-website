@@ -1,11 +1,17 @@
+import Image from "next/image";
+
 export default function Footer() {
   return (
     <footer className="border-t border-border-custom/50 py-12">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 md:flex-row lg:px-8">
         <div>
-          <span className="font-display text-lg font-bold text-text-primary">
-            FURIX<span className="text-accent-cyan">.</span>AI
-          </span>
+          <Image
+            src="/furix-logo-new.jpeg"
+            alt="Furix AI"
+            width={130}
+            height={43}
+            className="h-9 w-auto mix-blend-lighten"
+          />
         </div>
 
         <div className="flex items-center gap-6">
