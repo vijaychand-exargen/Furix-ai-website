@@ -97,6 +97,7 @@ export const frameworks: ComplianceFramework[] = [
     slug: "soc-2",
     name: "SOC 2 Type II",
     shortName: "SOC 2",
+    status: "live",
     description:
       "SOC 2 is an auditing procedure developed by the AICPA that ensures service providers securely manage data to protect the interests of the organization and the privacy of its clients.",
     categories: ["Audit", "Trust Services"],

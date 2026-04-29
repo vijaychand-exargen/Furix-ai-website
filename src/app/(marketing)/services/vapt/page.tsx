@@ -2,7 +2,7 @@ import ServiceDetailTemplate from "@/components/templates/ServiceDetailTemplate"
 import { vapt } from "@/lib/content/services";
 
 export const metadata = {
-  title: "Vulnerability Assessment & Penetration Testing | Furix AI",
+  title: "Vulnerability Assessment & Penetration Testing",
   description:
     "Comprehensive VAPT services combining automated scanning with expert manual testing to identify and remediate security weaknesses.",
 };

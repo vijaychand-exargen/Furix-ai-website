@@ -7,7 +7,7 @@ import SectionHeader from "@/components/shared/SectionHeader";
 import { pricingTiers, comparisonFeatures, pricingFAQ } from "@/lib/content/pricing";
 
 export const metadata = {
-  title: "Pricing | Furix AI",
+  title: "Pricing",
   description: "Transparent pricing that scales with your security needs. Choose the plan that fits your organization.",
 };
 

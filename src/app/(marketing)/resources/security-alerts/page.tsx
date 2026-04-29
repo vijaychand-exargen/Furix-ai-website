@@ -2,7 +2,7 @@ import ContentListingTemplate from "@/components/templates/ContentListingTemplat
 import { securityAlerts } from "@/lib/content/resources";
 
 export const metadata = {
-  title: "Security Alerts | Furix AI",
+  title: "Security Alerts",
   description: "Real-time notifications about critical vulnerabilities and active exploits affecting your stack.",
 };
 

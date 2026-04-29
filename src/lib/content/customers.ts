@@ -425,7 +425,7 @@ export const government: AudiencePageContent = {
       icon: "ClipboardCheck",
       title: "Automated NIST 800-53 Mapping",
       description:
-        "Continuously assess and document compliance against NIST 800-53, FISMA, CMMC, and CJIS with zero manual spreadsheet work.",
+        "Continuously assess and document compliance against NIST 800-53 today, with FedRAMP, FISMA, CMMC, and CJIS mapping shipping through 2026 — all anchored to Furix's in-house SCF crosswalk.",
     },
     {
       icon: "TrendingUp",

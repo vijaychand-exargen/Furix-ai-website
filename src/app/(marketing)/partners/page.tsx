@@ -65,7 +65,7 @@ const partnerSteps: ProcessStep[] = [
 ];
 
 export const metadata = {
-  title: "Partner Program | Furix AI",
+  title: "Partner Program",
   description: "Join the Furix AI MSP Partner Program. Earn recurring revenue while delivering enterprise-grade security to your clients.",
 };
 

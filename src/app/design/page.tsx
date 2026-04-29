@@ -19,7 +19,7 @@ import {
 } from "@/components/ui";
 
 export const metadata: Metadata = {
-  title: "Furix AI — Design System",
+  title: "Design System",
   robots: { index: false, follow: false },
 };
 

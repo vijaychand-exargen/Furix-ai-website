@@ -2,7 +2,7 @@ import ContentListingTemplate from "@/components/templates/ContentListingTemplat
 import { aiSecurityHub } from "@/lib/content/resources";
 
 export const metadata = {
-  title: "AI Security Hub | Furix AI",
+  title: "AI Security Hub",
   description: "Research, frameworks, and practical guidance for securing AI/ML systems and leveraging AI for cyber defense.",
 };
 

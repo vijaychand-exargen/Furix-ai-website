@@ -17,9 +17,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: CustomerStoryPageProps) {
   const { slug } = await params;
   const story = customerStories.items.find((item) => item.href.endsWith(`/${slug}`));
-  if (!story) return { title: "Story Not Found | Furix AI" };
+  if (!story) return { title: "Story Not Found" };
   return {
-    title: `${story.title} | Furix AI`,
+    title: story.title,
     description: story.description,
   };
 }
