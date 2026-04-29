@@ -45,23 +45,32 @@ export default function MegaMenuNavbar() {
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.5, ease: "easeOut" }}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        className={`fixed top-[28px] left-0 right-0 z-50 transition-all duration-300 border-b ${
           activeMenu
-            ? "bg-bg-primary border-b border-border-custom/50"
+            ? "bg-surface-0 border-border-default"
             : scrolled
-              ? "glass border-b border-border-custom/50"
-              : "bg-transparent"
+              ? "bg-surface-0/85 backdrop-blur-xl border-border-subtle"
+              : "bg-gradient-to-b from-surface-0 to-surface-0/80 border-transparent"
         }`}
         onMouseLeave={handleMouseLeave}
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-2 py-4 lg:px-4">
-          <Link href="/" className="flex items-center -ml-2">
+        <div className={`mx-auto flex max-w-7xl items-center justify-between px-4 lg:px-6 transition-all duration-300 ${scrolled ? "py-2" : "py-3"}`}>
+          <Link href="/" className="relative flex items-center group">
+            <span
+              aria-hidden
+              className="absolute inset-0 -z-10 rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-[var(--dur-default)]"
+              style={{
+                background:
+                  "radial-gradient(circle at center, rgba(224,40,46,0.30), transparent 70%)",
+                filter: "blur(20px)",
+              }}
+            />
             <Image
-              src="/furix-logo-new.jpeg"
+              src="/furix-logo-2026.jpeg"
               alt="Furix AI"
-              width={160}
-              height={53}
-              className="h-[88px] w-auto mix-blend-lighten"
+              width={1122}
+              height={1402}
+              className={`w-auto transition-all duration-300 [filter:brightness(1.06)_contrast(1.04)] ${scrolled ? "h-20" : "h-32"}`}
               priority
             />
           </Link>
@@ -76,15 +85,15 @@ export default function MegaMenuNavbar() {
               >
                 <Link
                   href={item.href}
-                  className={`flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+                  className={`flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium transition-colors duration-[var(--dur-default)] ${
                     activeMenu === item.label || pathname.startsWith(item.href)
-                      ? "text-white"
-                      : "text-text-secondary hover:text-white"
+                      ? "text-fg"
+                      : "text-fg-muted hover:text-fg"
                   }`}
                 >
                   {item.label}
                   <ChevronDown
-                    className={`h-3.5 w-3.5 transition-transform ${
+                    className={`h-3.5 w-3.5 transition-transform duration-[var(--dur-default)] ${
                       activeMenu === item.label ? "rotate-180" : ""
                     }`}
                   />
@@ -96,10 +105,10 @@ export default function MegaMenuNavbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+                className={`rounded-md px-3 py-2 text-sm font-medium transition-colors duration-[var(--dur-default)] ${
                   pathname === link.href
-                    ? "text-white"
-                    : "text-text-secondary hover:text-white"
+                    ? "text-fg"
+                    : "text-fg-muted hover:text-fg"
                 }`}
               >
                 {link.label}
@@ -108,7 +117,7 @@ export default function MegaMenuNavbar() {
 
             <Link
               href="#cta"
-              className="ml-4 rounded-lg border border-accent-cyan/30 bg-accent-cyan/10 px-5 py-2 text-sm font-medium text-accent-cyan transition-all hover:bg-accent-cyan/20"
+              className="ml-4 inline-flex items-center rounded-md border border-brand-red bg-brand-red px-5 py-2 text-sm font-medium text-white transition-[background,box-shadow] duration-[var(--dur-default)] ease-[var(--ease-out-expo)] hover:bg-brand-red-strong hover:shadow-[0_0_24px_rgba(224,40,46,0.35)]"
             >
               Get Started
             </Link>
@@ -117,7 +126,7 @@ export default function MegaMenuNavbar() {
           {/* Mobile hamburger */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="rounded-lg p-2 text-text-secondary hover:text-text-primary lg:hidden"
+            className="rounded-md p-2 text-fg-muted hover:text-fg lg:hidden"
           >
             {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>

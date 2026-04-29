@@ -5,28 +5,34 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export default function Differentiators() {
   return (
-    <section id="differentiators" className="relative py-24 md:py-32">
+    <section id="differentiators" className="relative py-28 md:py-36">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <ScrollReveal>
-          <p className="mb-2 font-mono text-xs tracking-wider text-accent-cyan uppercase">
-            WHY FURIX
-          </p>
-          <h2 className="font-display text-3xl font-bold text-text-primary md:text-4xl lg:text-5xl">
-            Built different. On purpose.
+          <div className="flex items-baseline gap-3">
+            <span className="h-px w-8 bg-brand-red" />
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-brand-red">
+              Why Furix
+            </p>
+          </div>
+          <h2 className="mt-4 max-w-3xl text-[40px] md:text-[56px] font-semibold leading-[1.05] tracking-[-0.022em] text-fg">
+            Built different.<br />
+            <span className="text-fg-muted">On purpose.</span>
           </h2>
         </ScrollReveal>
 
-        <div className="mt-12 space-y-5">
+        <div className="mt-14 space-y-px bg-border-subtle rounded-[var(--radius-lg)] overflow-hidden">
           {DIFFERENTIATORS.map((item, i) => (
-            <ScrollReveal key={i} delay={i * 0.15}>
-              <div className="flex flex-col gap-4 rounded-xl border border-border-custom/50 bg-bg-secondary/30 p-6 md:flex-row md:items-center md:gap-8 md:p-8">
-                <div className="shrink-0 md:w-40">
-                  <span className="font-mono text-2xl font-bold text-accent-cyan md:text-3xl">
-                    {item.metric}
+            <ScrollReveal key={i} delay={i * 0.1}>
+              <div className="grid gap-8 bg-surface-1 p-8 md:p-10 md:grid-cols-[260px_1fr] md:items-center transition-colors duration-[var(--dur-default)] hover:bg-surface-2">
+                <div>
+                  <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-fg-subtle">
+                    {String(i + 1).padStart(2, "0")} / {String(DIFFERENTIATORS.length).padStart(2, "0")}
                   </span>
+                  <div className="mt-3 font-mono text-3xl md:text-4xl font-medium tracking-[-0.02em] text-brand-red tabular">
+                    {item.metric}
+                  </div>
                 </div>
-                <div className="h-px w-full bg-border-custom/50 md:h-14 md:w-px" />
-                <p className="text-base text-text-secondary md:text-lg">
+                <p className="text-[17px] md:text-lg leading-relaxed text-fg-muted">
                   {item.description}
                 </p>
               </div>

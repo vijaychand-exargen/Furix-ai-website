@@ -6,11 +6,11 @@ export default function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 md:flex-row lg:px-8">
         <div>
           <Image
-            src="/furix-logo-new.jpeg"
+            src="/furix-logo-2026.jpeg"
             alt="Furix AI"
-            width={130}
-            height={43}
-            className="h-9 w-auto mix-blend-lighten"
+            width={1122}
+            height={1402}
+            className="h-16 w-auto mix-blend-lighten"
           />
         </div>
 

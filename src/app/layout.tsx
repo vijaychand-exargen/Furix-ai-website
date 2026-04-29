@@ -1,19 +1,7 @@
 import type { Metadata } from "next";
-import { Instrument_Sans, IBM_Plex_Sans, JetBrains_Mono } from "next/font/google";
+import { GeistSans } from "geist/font/sans";
+import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-
-const instrumentSans = Instrument_Sans({
-  variable: "--font-instrument-sans",
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const ibmPlexSans = IBM_Plex_Sans({
-  variable: "--font-ibm-plex-sans",
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-  display: "swap",
-});
 
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
@@ -26,8 +14,8 @@ export const metadata: Metadata = {
   description:
     "Agentless vulnerability scanning with autonomous AI agents. Deploy in minutes. Context-aware risk scoring. Automated compliance mapping.",
   icons: {
-    icon: "/favicon.ico",
-    apple: "/favicon.ico",
+    icon: "/furix-favicon-2026.png",
+    apple: "/furix-favicon-2026.png",
   },
   openGraph: {
     title: "Furix AI",
@@ -48,7 +36,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body
-        className={`${instrumentSans.variable} ${ibmPlexSans.variable} ${jetbrainsMono.variable} antialiased`}
+        className={`${GeistSans.variable} ${jetbrainsMono.variable} antialiased`}
       >
         {children}
       </body>
