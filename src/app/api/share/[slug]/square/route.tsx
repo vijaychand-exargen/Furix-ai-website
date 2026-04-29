@@ -102,9 +102,11 @@ export async function GET(_req: Request, ctx: Ctx) {
                   letterSpacing: 4,
                   textTransform: "uppercase",
                   fontWeight: 700,
+                  display: "flex",
                 }}
               >
-                FURIX
+                <span>FURI</span>
+                <span style={{ color: "#E0282E" }}>X</span>
               </span>
               <span
                 style={{

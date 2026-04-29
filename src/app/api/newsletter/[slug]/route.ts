@@ -76,7 +76,7 @@ function renderEmail(article: Article): string {
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
               <tr>
                 <td style="vertical-align:middle;">
-                  <span style="display:inline-block;font-family:'SF Mono',Menlo,Consolas,monospace;font-size:14px;letter-spacing:4px;color:#F5F5F7;font-weight:700;text-transform:uppercase;">FURIX</span>
+                  <span style="display:inline-block;font-family:'SF Mono',Menlo,Consolas,monospace;font-size:14px;letter-spacing:4px;color:#F5F5F7;font-weight:700;text-transform:uppercase;">FURI<span style="color:#E0282E;">X</span></span>
                   <span style="display:inline-block;font-family:'SF Mono',Menlo,Consolas,monospace;font-size:11px;letter-spacing:5px;color:#E0282E;font-weight:600;text-transform:uppercase;margin-left:6px;">/ FEED</span>
                 </td>
                 <td align="right" style="vertical-align:middle;">
@@ -163,7 +163,7 @@ function renderEmail(article: Article): string {
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
               <tr>
                 <td style="vertical-align:top;">
-                  <p style="margin:0;font-family:'SF Mono',Menlo,Consolas,monospace;font-size:11px;letter-spacing:3px;color:#F5F5F7;font-weight:600;text-transform:uppercase;">FURIX <span style="color:#E0282E;">/ FEED</span></p>
+                  <p style="margin:0;font-family:'SF Mono',Menlo,Consolas,monospace;font-size:11px;letter-spacing:3px;color:#F5F5F7;font-weight:600;text-transform:uppercase;">FURI<span style="color:#E0282E;">X</span> <span style="color:#E0282E;">/ FEED</span></p>
                   <p style="margin:8px 0 0;font-size:12px;color:#71717A;line-height:1.6;">
                     The threat-intel feed from Furix.<br/>
                     Live CVEs, attribution, detection engineering.

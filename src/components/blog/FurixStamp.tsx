@@ -34,7 +34,9 @@ export function FurixStamp({ className, size = "md" }: Props) {
         />
       </div>
       <div className="flex flex-col leading-none">
-        <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-fg">Furix</span>
+        <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-fg">
+          Furi<span className="text-brand-red">x</span>
+        </span>
         <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-brand-red mt-1">
           / Feed
         </span>
