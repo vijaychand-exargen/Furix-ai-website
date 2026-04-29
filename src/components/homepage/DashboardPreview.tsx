@@ -53,12 +53,12 @@ function StatLite({ label, value, delta, trend, icon }: StatLiteProps) {
   );
 }
 
-const TIMELINE = [
+const TIMELINE: { t: string; text: string; red?: boolean }[] = [
   { t: "14:32:18", text: "CVE-2026-3110 detected on web-edge-01" },
   { t: "14:32:21", text: "Outbound connection to 10.0.4.118" },
   { t: "14:32:24", text: "Auth attempt on auth-svc-02" },
   { t: "14:32:27", text: "Furix isolated web-edge-01 (auto)", red: true },
-] as const;
+];
 
 export default function DashboardPreview() {
   return (

@@ -1,7 +1,6 @@
 import { ArticleCard, FurixStamp } from "@/components/blog";
 import {
   ARTICLES,
-  RELATED_ARTICLES,
   CATEGORIES,
   type ArticleSummary,
   type Article,
@@ -20,8 +19,11 @@ function toSummary(a: Article): ArticleSummary {
 }
 
 export default function BlogsPage() {
-  const featured = toSummary(ARTICLES[0]);
-  const rest = RELATED_ARTICLES;
+  // Only show articles that have full bodies. New posts are added to ARTICLES
+  // in src/lib/blog.ts once approved by the team.
+  const published = ARTICLES.map(toSummary);
+  const featured = published[0];
+  const rest = published.slice(1);
 
   return (
     <main className="relative">
@@ -106,19 +108,37 @@ export default function BlogsPage() {
           <div className="flex items-baseline gap-3">
             <span className="h-px w-8 bg-brand-red" />
             <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-brand-red">
-              Latest
+              {rest.length > 0 ? "Latest" : "More incoming"}
             </p>
           </div>
-          <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-fg-subtle">
-            {rest.length} reports
-          </span>
+          {rest.length > 0 && (
+            <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-fg-subtle">
+              {rest.length} report{rest.length === 1 ? "" : "s"}
+            </span>
+          )}
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {rest.map((a) => (
-            <ArticleCard key={a.slug} article={a} />
-          ))}
-        </div>
+        {rest.length > 0 ? (
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {rest.map((a) => (
+              <ArticleCard key={a.slug} article={a} />
+            ))}
+          </div>
+        ) : (
+          <div className="rounded-[var(--radius-lg)] border border-border-default bg-surface-1 px-8 py-12 text-center">
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-brand-red">
+              On the wire
+            </p>
+            <h3 className="mt-3 text-[22px] font-semibold tracking-[-0.014em] text-fg">
+              New briefings being prepped by the Furix research team.
+            </h3>
+            <p className="mt-3 text-[15px] text-fg-muted max-w-xl mx-auto leading-relaxed">
+              We&apos;re drafting deeper coverage on AI-driven attacker tooling,
+              compliance automation, and detection engineering. Subscribe below to
+              get the next post the moment it ships.
+            </p>
+          </div>
+        )}
       </section>
     </main>
   );

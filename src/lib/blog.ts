@@ -226,10 +226,11 @@ export function getArticle(slug: string): Article | undefined {
 }
 
 export function getAllArticleSummaries(): ArticleSummary[] {
-  return [...ARTICLES, ...RELATED_ARTICLES].map(({ body, ...rest }) => {
+  const fromArticles: ArticleSummary[] = ARTICLES.map(({ body, ...rest }) => {
     void body;
     return rest as ArticleSummary;
   });
+  return [...fromArticles, ...RELATED_ARTICLES];
 }
 
 export function formatDate(iso: string): string {

@@ -43,12 +43,12 @@ export default function StatusBar() {
         </div>
         <div className="flex items-center gap-3 text-fg-subtle">
           <span className="hidden md:inline">3 active investigations</span>
-          <a
-            href="#"
-            className="hover:text-fg transition-colors duration-[var(--dur-default)]"
+          <span
+            aria-label="System status"
+            className="text-fg-subtle"
           >
-            Status →
-          </a>
+            Status nominal
+          </span>
         </div>
       </div>
       {/* Scroll-progress hairline */}
