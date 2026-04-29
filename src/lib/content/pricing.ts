@@ -98,7 +98,7 @@ export const pricingFAQ: FAQItem[] = [
   {
     question: "What compliance frameworks are included?",
     answer:
-      "SOC 2 mapping is live today on every plan. Starter and Professional unlock the rest of our 15-framework roadmap as it ships through 2026 — including CIS v8.1, PCI-DSS 4.0, ISO 27001, NIST CSF 2.0, HIPAA, GDPR, SOX, CMMC, FedRAMP, DORA, NIS2, COBIT, CCPA, and CSPM. Enterprise includes all of these plus custom framework mapping. See the compliance frameworks page for live/roadmap status on each.",
+      "Eight frameworks are mapped and live today: NIST 800-53 Rev 5, NIST CSF 2.0, SOC 2, ISO 27001, PCI-DSS 4.0, HIPAA, GDPR, and CIS v8.1. Starter includes CIS v8.1, PCI-DSS 4.0, ISO 27001, NIST CSF 2.0, and SOC 2. Professional adds NIST 800-53, HIPAA, and GDPR — plus our compliance roadmap (CMMC, FedRAMP, SOX, DORA, NIS2, COBIT, CCPA, CSPM) as each crosswalk seed lands. Enterprise includes everything plus custom framework mapping.",
   },
   {
     question: "How does auto-remediation work?",

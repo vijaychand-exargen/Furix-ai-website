@@ -5,6 +5,7 @@ export const frameworks: ComplianceFramework[] = [
     slug: "cis-v8",
     name: "CIS Controls v8.1",
     shortName: "CIS v8.1",
+    status: "live",
     description:
       "The Center for Internet Security Controls provide a prioritized set of actions that collectively form a defense-in-depth approach to mitigate the most common attacks against systems and networks.",
     categories: ["General Security", "Best Practices"],
@@ -29,6 +30,7 @@ export const frameworks: ComplianceFramework[] = [
     slug: "pci-dss-4",
     name: "PCI-DSS 4.0",
     shortName: "PCI-DSS 4.0",
+    status: "live",
     description:
       "The Payment Card Industry Data Security Standard ensures that all companies that accept, process, store, or transmit credit card information maintain a secure environment.",
     categories: ["Financial", "Payment Security"],
@@ -53,6 +55,7 @@ export const frameworks: ComplianceFramework[] = [
     slug: "iso-27001",
     name: "ISO/IEC 27001:2022",
     shortName: "ISO 27001",
+    status: "live",
     description:
       "The international standard for information security management systems (ISMS), providing a systematic approach to managing sensitive company information.",
     categories: ["International", "ISMS"],
@@ -75,6 +78,7 @@ export const frameworks: ComplianceFramework[] = [
     slug: "nist-csf-2",
     name: "NIST Cybersecurity Framework 2.0",
     shortName: "NIST CSF 2.0",
+    status: "live",
     description:
       "The NIST Cybersecurity Framework provides a comprehensive taxonomy of outcomes for managing cybersecurity risk, organized around six core functions.",
     categories: ["US Government", "Risk Management"],
@@ -91,6 +95,28 @@ export const frameworks: ComplianceFramework[] = [
       "Automated mapping of security controls to CSF subcategories",
       "Continuous monitoring aligned to Detect and Protect functions",
       "Incident response playbooks aligned to Respond and Recover",
+    ],
+  },
+  {
+    slug: "nist-800-53-rev5",
+    name: "NIST SP 800-53 Rev 5",
+    shortName: "NIST 800-53",
+    status: "live",
+    description:
+      "The NIST Special Publication 800-53 Revision 5 catalog provides the canonical security and privacy controls used across US federal information systems and as the foundation of FedRAMP, FISMA, and CMMC.",
+    categories: ["US Government", "Foundational"],
+    keyRequirements: [
+      "287 base controls + ~909 control enhancements across 20 families",
+      "Access control, audit & accountability, configuration management",
+      "Identification & authentication, incident response, system & comms protection",
+      "Risk assessment, supply chain risk management, privacy controls (PT family)",
+      "Continuous monitoring and authorization-to-operate (ATO) evidence",
+    ],
+    howWeHelp: [
+      "Full official OSCAL catalog parsed and indexed in the Furix SCF crosswalk ledger",
+      "Per-control evidence trails signed with the same Ed25519 key used for delta integrity",
+      "Automated control-status reporting that drops into Vanta, Drata, and Tugboat without remapping",
+      "Foundation for derivative frameworks (FedRAMP, FISMA, CMMC) as their crosswalks land",
     ],
   },
   {
@@ -119,6 +145,7 @@ export const frameworks: ComplianceFramework[] = [
     slug: "hipaa",
     name: "HIPAA Security Rule",
     shortName: "HIPAA",
+    status: "live",
     description:
       "The Health Insurance Portability and Accountability Act establishes national standards to protect sensitive patient health information from being disclosed without consent.",
     categories: ["Healthcare", "Privacy"],
@@ -140,6 +167,7 @@ export const frameworks: ComplianceFramework[] = [
     slug: "gdpr",
     name: "General Data Protection Regulation",
     shortName: "GDPR",
+    status: "live",
     description:
       "The EU regulation on data protection and privacy for all individuals within the European Union and the European Economic Area, governing the export of personal data.",
     categories: ["EU", "Data Privacy"],

@@ -90,8 +90,11 @@ export const COMPLIANCE_FRAMEWORKS = [
   "CSPM",
   "SOC 2",
   "NIST CSF 2.0",
+  "NIST 800-53",
   "ISO 27001",
   "PCI-DSS 4.0",
+  "HIPAA",
+  "CIS v8.1",
 ] as const;
 
 export const NAV_LINKS = [
