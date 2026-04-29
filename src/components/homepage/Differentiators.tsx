@@ -5,7 +5,16 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export default function Differentiators() {
   return (
-    <section id="differentiators" className="relative py-28 md:py-36">
+    <section id="differentiators" className="relative py-28 md:py-36 overflow-hidden">
+      {/* Subtle red ambient glow behind cards */}
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(ellipse 65% 60% at 50% 65%, rgba(224,40,46,0.20), rgba(224,40,46,0.05) 50%, transparent 75%)",
+        }}
+      />
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <ScrollReveal>
           <div className="flex items-baseline gap-3">

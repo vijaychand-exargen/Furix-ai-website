@@ -23,7 +23,7 @@ export default function Breadcrumbs() {
   }));
 
   return (
-    <nav className="mx-auto max-w-7xl px-6 pt-24 lg:px-8">
+    <nav className="mx-auto max-w-7xl px-6 pt-28 lg:px-8">
       <ol className="flex items-center gap-1 text-sm">
         <li>
           <Link href="/" className="text-text-secondary hover:text-text-primary transition-colors">

@@ -34,7 +34,7 @@ export default function AnimatedText({
         </motion.span>
       ))}
       {isInView && (
-        <span className="cursor-blink ml-0.5 text-accent-cyan">|</span>
+        <span className="cursor-blink ml-0.5 text-brand-red">|</span>
       )}
     </span>
   );

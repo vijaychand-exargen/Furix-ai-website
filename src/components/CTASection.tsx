@@ -53,12 +53,12 @@ export default function CTASection() {
               placeholder="Your work email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="rounded-lg border border-border-custom bg-bg-secondary px-4 py-3 text-base text-text-primary placeholder:text-text-secondary/50 focus:border-accent-cyan/50 focus:outline-none focus:ring-1 focus:ring-accent-cyan/30 sm:w-80"
+              className="rounded-lg border border-border-custom bg-bg-secondary px-4 py-3 text-base text-text-primary placeholder:text-text-secondary/50 focus:border-brand-red/50 focus:outline-none focus:ring-1 focus:ring-brand-red/30 sm:w-80"
             />
             <button
               type="submit"
               disabled={status === "loading"}
-              className="rounded-lg bg-accent-cyan px-6 py-3 text-base font-semibold text-bg-primary transition-all hover:shadow-[0_0_30px_rgba(0,240,255,0.3)] disabled:opacity-50"
+              className="rounded-lg bg-brand-red px-6 py-3 text-base font-semibold text-bg-primary transition-all hover:shadow-[0_0_30px_rgba(0,240,255,0.3)] disabled:opacity-50"
             >
               {status === "loading" ? "Submitting..." : "Request Early Access"}
             </button>

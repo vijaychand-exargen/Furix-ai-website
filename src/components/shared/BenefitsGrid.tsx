@@ -46,7 +46,7 @@ export default function BenefitsGrid({
             return (
               <ScrollReveal key={i} delay={i * 0.08}>
                 <GlassCard className="h-full">
-                  <Icon className="mb-4 h-6 w-6 text-accent-cyan" />
+                  <Icon className="mb-4 h-6 w-6 text-brand-red" />
                   <h3 className="font-display text-lg font-semibold text-text-primary">
                     {benefit.title}
                   </h3>

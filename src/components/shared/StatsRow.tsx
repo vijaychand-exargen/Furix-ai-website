@@ -23,7 +23,7 @@ export default function StatsRow({ stats }: StatsRowProps) {
                       : ""
                   }`}
                 >
-                  <div className="font-mono text-3xl font-bold text-accent-cyan md:text-4xl">
+                  <div className="font-mono text-3xl font-bold text-brand-red md:text-4xl">
                     {stat.value}
                   </div>
                   <p className="mt-2 text-sm text-text-secondary">{stat.label}</p>

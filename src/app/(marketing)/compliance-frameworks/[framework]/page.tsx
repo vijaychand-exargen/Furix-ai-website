@@ -50,7 +50,7 @@ export default async function FrameworkDetailPage({ params }: FrameworkPageProps
           <ul className="mt-10 grid gap-4 sm:grid-cols-2">
             {fw.keyRequirements.map((req, i) => (
               <li key={i} className="glass flex items-start gap-4 rounded-xl p-5">
-                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-cyan" />
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand-red" />
                 <span className="text-sm leading-relaxed text-text-secondary">{req}</span>
               </li>
             ))}
@@ -70,7 +70,7 @@ export default async function FrameworkDetailPage({ params }: FrameworkPageProps
           <ul className="mt-10 grid gap-4 sm:grid-cols-2">
             {fw.howWeHelp.map((item, i) => (
               <li key={i} className="glass flex items-start gap-4 rounded-xl p-5">
-                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-cyan" />
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand-red" />
                 <span className="text-sm leading-relaxed text-text-secondary">{item}</span>
               </li>
             ))}

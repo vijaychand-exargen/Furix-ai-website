@@ -5,7 +5,7 @@ interface BadgeProps {
 }
 
 const variants = {
-  cyan: "border-accent-cyan/20 bg-accent-cyan/5 text-accent-cyan",
+  cyan: "border-brand-red/20 bg-brand-red/5 text-brand-red",
   amber: "border-accent-amber/20 bg-accent-amber/5 text-accent-amber",
   green: "border-accent-green/20 bg-accent-green/5 text-accent-green",
   red: "border-accent-red/20 bg-accent-red/5 text-accent-red",

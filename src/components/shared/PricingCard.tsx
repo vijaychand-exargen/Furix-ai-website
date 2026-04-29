@@ -16,7 +16,7 @@ export default function PricingCard({
   return (
     <div
       className={`glass relative flex flex-col rounded-2xl p-8 ${
-        highlighted ? "border-accent-cyan/30 shadow-[0_0_40px_rgba(0,240,255,0.08)]" : ""
+        highlighted ? "border-brand-red/30 shadow-[0_0_40px_rgba(0,240,255,0.08)]" : ""
       }`}
     >
       {badge && (
@@ -35,7 +35,7 @@ export default function PricingCard({
       <ul className="mt-8 flex-1 space-y-3">
         {features.map((feature, i) => (
           <li key={i} className="flex items-start gap-3">
-            <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-cyan" />
+            <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand-red" />
             <span className="text-sm text-text-secondary">{feature}</span>
           </li>
         ))}

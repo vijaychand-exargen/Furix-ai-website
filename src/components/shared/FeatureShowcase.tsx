@@ -28,7 +28,7 @@ export default function FeatureShowcase({ items }: FeatureShowcaseProps) {
                     <div className="glass rounded-2xl p-8 md:p-12">
                       <div className="grid-pattern rounded-xl bg-bg-secondary/50 p-8">
                         <div className="flex items-center justify-center">
-                          <div className="h-40 w-full rounded-lg border border-accent-cyan/10 bg-gradient-to-br from-accent-cyan/5 to-transparent md:h-56" />
+                          <div className="h-40 w-full rounded-lg border border-brand-red/10 bg-gradient-to-br from-brand-red/5 to-transparent md:h-56" />
                         </div>
                       </div>
                     </div>
@@ -46,7 +46,7 @@ export default function FeatureShowcase({ items }: FeatureShowcaseProps) {
                     <ul className="mt-6 space-y-3">
                       {item.features.map((feature, j) => (
                         <li key={j} className="flex items-start gap-3">
-                          <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-cyan" />
+                          <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand-red" />
                           <span className="text-sm text-text-secondary">{feature}</span>
                         </li>
                       ))}

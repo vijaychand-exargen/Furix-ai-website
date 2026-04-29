@@ -5,7 +5,16 @@ import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export default function ProblemSection() {
   return (
-    <section className="relative py-28 md:py-36 border-t border-border-subtle">
+    <section className="relative py-28 md:py-36 border-t border-border-subtle overflow-hidden">
+      {/* Subtle red ambient glow behind cards */}
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(ellipse 75% 55% at 50% 72%, rgba(224,40,46,0.22), rgba(224,40,46,0.06) 50%, transparent 75%)",
+        }}
+      />
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <ScrollReveal>
           <div className="flex items-baseline gap-3">

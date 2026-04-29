@@ -25,18 +25,18 @@ export default function ComplianceFrameworksPage() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {frameworks.map((fw) => (
               <Link key={fw.slug} href={`/compliance-frameworks/${fw.slug}`} className="group block">
-                <GlassCard className="h-full transition-all duration-300 group-hover:border-accent-cyan/20 group-hover:shadow-[0_0_30px_rgba(0,240,255,0.06)]">
+                <GlassCard className="h-full transition-all duration-300 group-hover:border-brand-red/20 group-hover:shadow-[0_0_30px_rgba(0,240,255,0.06)]">
                   <div className="mb-3 flex flex-wrap gap-2">
                     {fw.categories.map((cat) => (
                       <span
                         key={cat}
-                        className="rounded-full bg-accent-cyan/10 px-3 py-1 font-mono text-xs text-accent-cyan"
+                        className="rounded-full bg-brand-red/10 px-3 py-1 font-mono text-xs text-brand-red"
                       >
                         {cat}
                       </span>
                     ))}
                   </div>
-                  <h3 className="font-display text-lg font-semibold text-text-primary group-hover:text-accent-cyan transition-colors">
+                  <h3 className="font-display text-lg font-semibold text-text-primary group-hover:text-brand-red transition-colors">
                     {fw.shortName}
                   </h3>
                   <p className="mt-1 text-sm font-medium text-text-secondary">{fw.name}</p>

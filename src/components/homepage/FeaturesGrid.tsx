@@ -33,8 +33,17 @@ const accentColors = [
 
 export default function FeaturesGrid() {
   return (
-    <section id="features" className="relative py-28 md:py-36">
+    <section id="features" className="relative py-28 md:py-36 overflow-hidden">
       <div aria-hidden className="dot-pattern absolute inset-0 opacity-[0.18]" />
+      {/* Subtle red ambient glow behind cards */}
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(ellipse 80% 55% at 50% 70%, rgba(224,40,46,0.22), rgba(224,40,46,0.05) 55%, transparent 78%)",
+        }}
+      />
       <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
         <ScrollReveal>
           <div className="flex items-baseline gap-3">

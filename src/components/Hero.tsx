@@ -28,15 +28,15 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: [0.21, 0.47, 0.32, 0.98] }}
           className="max-w-3xl"
         >
-          <div className="mb-5 inline-block rounded-full border border-accent-cyan/20 bg-accent-cyan/5 px-4 py-1.5">
-            <span className="font-mono text-xs tracking-wider text-accent-cyan">
+          <div className="mb-5 inline-block rounded-full border border-brand-red/20 bg-brand-red/5 px-4 py-1.5">
+            <span className="font-mono text-xs tracking-wider text-brand-red">
               AI-POWERED CYBERSECURITY
             </span>
           </div>
 
           <h1 className="font-display text-5xl font-bold leading-[1.08] tracking-tight text-text-primary md:text-6xl lg:text-7xl">
             Your Network Sees Threats.{" "}
-            <span className="text-accent-cyan glow-cyan-text">
+            <span className="text-brand-red glow-red-text">
               We See Through Them.
             </span>
           </h1>
@@ -49,7 +49,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <a
               href="#cta"
-              className="inline-flex items-center justify-center rounded-lg bg-accent-cyan px-6 py-3 text-base font-semibold text-bg-primary transition-all hover:shadow-[0_0_30px_rgba(0,240,255,0.3)]"
+              className="inline-flex items-center justify-center rounded-lg bg-brand-red px-6 py-3 text-base font-semibold text-bg-primary transition-all hover:shadow-[0_0_30px_rgba(0,240,255,0.3)]"
             >
               Request Early Access
             </a>

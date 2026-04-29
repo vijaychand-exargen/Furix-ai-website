@@ -8,7 +8,16 @@ const ICONS = [Plug, Cpu, ShieldCheck];
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="relative py-28 md:py-36">
+    <section id="how-it-works" className="relative py-28 md:py-36 overflow-hidden">
+      {/* Subtle red ambient glow behind cards */}
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(ellipse 75% 55% at 50% 70%, rgba(224,40,46,0.22), rgba(224,40,46,0.06) 50%, transparent 75%)",
+        }}
+      />
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <ScrollReveal>
           <div className="flex items-baseline gap-3">

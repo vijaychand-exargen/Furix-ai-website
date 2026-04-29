@@ -17,7 +17,7 @@ export default function SectionHeader({
   badgeVariant = "cyan",
   centered = false,
 }: SectionHeaderProps) {
-  const badgeColor = badgeVariant === "cyan" ? "text-accent-cyan" : "text-accent-amber";
+  const badgeColor = badgeVariant === "cyan" ? "text-brand-red" : "text-accent-amber";
 
   return (
     <ScrollReveal>

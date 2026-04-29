@@ -19,9 +19,9 @@ export default function PageHero({
   centered = false,
 }: PageHeroProps) {
   return (
-    <section className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
+    <section className="relative overflow-hidden pt-36 pb-20 md:pt-44 md:pb-28">
       <div className="dot-pattern absolute inset-0 opacity-20" />
-      <div className="absolute inset-0 bg-gradient-to-b from-accent-cyan/[0.03] to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-b from-brand-red/[0.03] to-transparent" />
 
       <div className={`relative mx-auto max-w-7xl px-6 lg:px-8 ${centered ? "text-center" : ""}`}>
         <motion.div
@@ -35,7 +35,7 @@ export default function PageHero({
           <h1 className="mt-5 font-display text-4xl font-bold leading-[1.1] tracking-tight text-text-primary md:text-5xl lg:text-6xl">
             {heading}{" "}
             {headingAccent && (
-              <span className="text-accent-cyan glow-cyan-text">{headingAccent}</span>
+              <span className="text-brand-red glow-red-text">{headingAccent}</span>
             )}
           </h1>
 
