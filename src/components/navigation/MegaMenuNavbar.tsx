@@ -56,13 +56,24 @@ export default function MegaMenuNavbar() {
       >
         <div className={`mx-auto flex max-w-7xl items-center justify-between px-4 lg:px-6 transition-all duration-300 ${scrolled ? "py-2" : "py-3"}`}>
           <Link href="/" className="relative flex items-center group">
+            {/* Outer ambient red glow — separates the dark JPEG logo from
+                the dark navbar. Always visible, intensifies on hover. */}
             <span
               aria-hidden
-              className="absolute inset-0 -z-10 rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-[var(--dur-default)]"
+              className="absolute inset-0 -z-10 opacity-90 group-hover:opacity-100 transition-opacity duration-[var(--dur-default)]"
               style={{
                 background:
-                  "radial-gradient(circle at center, rgba(224,40,46,0.30), transparent 70%)",
-                filter: "blur(20px)",
+                  "radial-gradient(ellipse 80% 70% at center, rgba(224,40,46,0.65), rgba(224,40,46,0.25) 40%, transparent 75%)",
+                filter: "blur(24px)",
+              }}
+            />
+            {/* Tight red rim glow right at the logo edge */}
+            <span
+              aria-hidden
+              className="absolute inset-2 -z-10 rounded-lg opacity-70 group-hover:opacity-100 transition-opacity duration-[var(--dur-default)]"
+              style={{
+                boxShadow:
+                  "0 0 24px 4px rgba(224,40,46,0.45), inset 0 0 12px rgba(224,40,46,0.20)",
               }}
             />
             <Image
@@ -70,7 +81,7 @@ export default function MegaMenuNavbar() {
               alt="Furix AI"
               width={1122}
               height={1402}
-              className={`w-auto transition-all duration-300 [filter:brightness(1.06)_contrast(1.04)] ${scrolled ? "h-20" : "h-32"}`}
+              className={`relative w-auto rounded-lg transition-all duration-300 [filter:brightness(1.08)_contrast(1.06)] ${scrolled ? "h-20" : "h-32"}`}
               priority
             />
           </Link>
