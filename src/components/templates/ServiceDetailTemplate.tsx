@@ -59,7 +59,7 @@ export default function ServiceDetailTemplate({ content }: ServiceDetailTemplate
       <CTABanner
         heading="Let's discuss your security needs"
         description="Talk to our team about how we can help protect your organization."
-        primaryCTA={{ label: "Contact Us", href: "#cta" }}
+        primaryCTA={{ label: "Request Early Access", href: "/#cta" }}
         secondaryCTA={{ label: "View All Services", href: "/services" }}
       />
     </>

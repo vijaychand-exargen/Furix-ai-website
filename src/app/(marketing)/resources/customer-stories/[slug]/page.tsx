@@ -75,8 +75,8 @@ export default async function CustomerStoryPage({ params }: CustomerStoryPagePro
       <CTABanner
         heading="Ready to achieve similar results?"
         description="See how Furix AI can transform your security operations and compliance program."
-        primaryCTA={{ label: "Start Free Trial", href: "#cta" }}
-        secondaryCTA={{ label: "Schedule a Demo", href: "#cta" }}
+        primaryCTA={{ label: "Request Early Access", href: "/#cta" }}
+        secondaryCTA={{ label: "Email Us", href: "mailto:hello@furix.ai?subject=Furix%20AI%20%E2%80%94%20Request%20Early%20Access" }}
       />
     </>
   );

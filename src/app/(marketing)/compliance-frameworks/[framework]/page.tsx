@@ -41,10 +41,10 @@ export default async function FrameworkDetailPage({ params }: FrameworkPageProps
         description={fw.description}
         primaryCTA={
           isLive
-            ? { label: "Start Free Trial", href: "#cta" }
-            : { label: "Get notified at launch", href: "#cta" }
+            ? { label: "Request Early Access", href: "/#cta" }
+            : { label: "Get notified at launch", href: "/#cta" }
         }
-        secondaryCTA={{ label: "Talk to an Expert", href: "#cta" }}
+        secondaryCTA={{ label: "Email Us", href: "mailto:hello@furix.ai?subject=Furix%20AI%20%E2%80%94%20Request%20Early%20Access" }}
       />
 
       {!isLive && (
@@ -141,10 +141,10 @@ export default async function FrameworkDetailPage({ params }: FrameworkPageProps
         }
         primaryCTA={
           isLive
-            ? { label: "Start Free Trial", href: "#cta" }
-            : { label: "Notify me at launch", href: "#cta" }
+            ? { label: "Request Early Access", href: "/#cta" }
+            : { label: "Notify me at launch", href: "/#cta" }
         }
-        secondaryCTA={{ label: "Schedule a Demo", href: "#cta" }}
+        secondaryCTA={{ label: "Email Us", href: "mailto:hello@furix.ai?subject=Furix%20AI%20%E2%80%94%20Request%20Early%20Access" }}
       />
     </>
   );

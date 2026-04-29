@@ -102,3 +102,17 @@ export const NAV_LINKS = [
   { label: "How It Works", href: "#how-it-works" },
   { label: "Why Furix", href: "#differentiators" },
 ] as const;
+
+// ─── Conversion / contact ───
+// Single source of truth for every "Request Early Access" / "Email Us" CTA
+// across the marketing site. Change the address here to update everywhere.
+export const CONTACT_EMAIL =
+  process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@furix.ai";
+
+/** Homepage anchor that hosts the "Request Early Access" waitlist form. */
+export const EARLY_ACCESS_HREF = "/#cta";
+
+/** mailto: link for the secondary "Email Us" CTA, with a Furix-tagged subject. */
+export const CONTACT_MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+  "Furix AI — Request Early Access",
+)}`;

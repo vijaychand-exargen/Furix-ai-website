@@ -84,7 +84,7 @@ export default function Hero() {
               transition={{ duration: 0.7, ease, delay: 0.22 }}
               className="mt-10 flex flex-wrap items-center gap-3"
             >
-              <Button size="lg" href="#cta" iconRight={<ArrowRight className="h-4 w-4" />}>
+              <Button size="lg" href="/#cta" iconRight={<ArrowRight className="h-4 w-4" />}>
                 Request Early Access
               </Button>
               <Button size="lg" variant="outline" href="#how-it-works">

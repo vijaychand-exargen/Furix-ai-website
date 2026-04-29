@@ -31,7 +31,7 @@ export default function ProductDetailTemplate({ content }: ProductDetailTemplate
       <CTABanner
         heading="Ready to get started?"
         description="Deploy in minutes. See results immediately. No agents required."
-        primaryCTA={{ label: "Request Early Access", href: "#cta" }}
+        primaryCTA={{ label: "Request Early Access", href: "/#cta" }}
         secondaryCTA={{ label: "See Platform Overview", href: "/platform" }}
       />
     </>

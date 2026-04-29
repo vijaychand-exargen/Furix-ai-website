@@ -59,8 +59,8 @@ export default function PricingPage() {
       <CTABanner
         heading="Ready to secure your organization?"
         description="Start your free trial today or talk to our team about an Enterprise plan tailored to your needs."
-        primaryCTA={{ label: "Start Free Trial", href: "#cta" }}
-        secondaryCTA={{ label: "Contact Sales", href: "#cta" }}
+        primaryCTA={{ label: "Request Early Access", href: "/#cta" }}
+        secondaryCTA={{ label: "Email Us", href: "mailto:hello@furix.ai?subject=Furix%20AI%20%E2%80%94%20Request%20Early%20Access" }}
       />
     </>
   );

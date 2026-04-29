@@ -116,10 +116,10 @@ export default function MegaMenuNavbar() {
             ))}
 
             <Link
-              href="#cta"
+              href="/#cta"
               className="ml-4 inline-flex items-center rounded-md border border-brand-red bg-brand-red px-5 py-2 text-sm font-medium text-white transition-[background,box-shadow] duration-[var(--dur-default)] ease-[var(--ease-out-expo)] hover:bg-brand-red-strong hover:shadow-[0_0_24px_rgba(224,40,46,0.35)]"
             >
-              Get Started
+              Request Early Access
             </Link>
           </div>
 

@@ -78,8 +78,8 @@ export default function ComplianceFrameworksPage() {
       <CTABanner
         heading="Simplify compliance across every framework"
         description="See how Furix AI automates compliance mapping, evidence collection, and audit reporting — and get notified the moment a roadmap framework goes live."
-        primaryCTA={{ label: "Start Free Trial", href: "#cta" }}
-        secondaryCTA={{ label: "Talk to an Expert", href: "#cta" }}
+        primaryCTA={{ label: "Request Early Access", href: "/#cta" }}
+        secondaryCTA={{ label: "Email Us", href: "mailto:hello@furix.ai?subject=Furix%20AI%20%E2%80%94%20Request%20Early%20Access" }}
       />
     </>
   );

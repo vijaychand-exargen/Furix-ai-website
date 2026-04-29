@@ -8,7 +8,7 @@ export const solutionsOverview: ProductPageContent = {
     headingAccent: "Simplified",
     description:
       "Furix AI delivers a comprehensive suite of agentless cybersecurity solutions that unify risk management, compliance, and threat protection into a single AI-powered platform.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See All Solutions", href: "/solutions" },
   },
   showcaseItems: [
@@ -123,7 +123,7 @@ export const riskOperations: ProductPageContent = {
     headingAccent: "Real-Time Clarity",
     description:
       "Centralize risk visibility across your entire digital estate. Furix AI aggregates, correlates, and prioritizes risks so your security team can focus on what truly matters.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See All Solutions", href: "/solutions" },
   },
   showcaseItems: [
@@ -220,7 +220,7 @@ export const solutionsCompliance: ProductPageContent = {
     headingAccent: "Zero Manual Effort",
     description:
       "Automate evidence collection, control mapping, and audit preparation across every major compliance framework. Stay audit-ready 365 days a year with Furix AI.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See All Solutions", href: "/solutions" },
   },
   showcaseItems: [
@@ -329,7 +329,7 @@ export const maturityRiskAssessment: ProductPageContent = {
     headingAccent: "Chart Your Growth",
     description:
       "Understand exactly where your security program stands today and get a clear, actionable roadmap to reach your target maturity level with AI-powered assessments.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See All Solutions", href: "/solutions" },
   },
   showcaseItems: [
@@ -425,7 +425,7 @@ export const remediation: ProductPageContent = {
     headingAccent: "At Machine Speed",
     description:
       "Stop spending weeks chasing fixes. Furix AI generates context-aware remediation playbooks, automates one-click fixes, and tracks every resolution to completion.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See All Solutions", href: "/solutions" },
   },
   showcaseItems: [
@@ -522,7 +522,7 @@ export const threatProtection: ProductPageContent = {
     headingAccent: "Before Impact",
     description:
       "Stay ahead of adversaries with AI-powered threat intelligence, attack surface monitoring, and proactive exposure management — all without deploying a single agent.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See All Solutions", href: "/solutions" },
   },
   showcaseItems: [
@@ -625,7 +625,7 @@ export const anomalyDetection: ProductPageContent = {
     headingAccent: "Powered by AI",
     description:
       "Identify suspicious patterns, insider threats, and zero-day attacks that rule-based systems miss. Furix AI learns what normal looks like and alerts on what does not.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See All Solutions", href: "/solutions" },
   },
   showcaseItems: [
@@ -721,7 +721,7 @@ export const automation: ProductPageContent = {
     headingAccent: "Without Complexity",
     description:
       "Eliminate repetitive security tasks with intelligent automation. Furix AI orchestrates responses, streamlines operations, and frees your team to focus on strategic initiatives.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See All Solutions", href: "/solutions" },
   },
   showcaseItems: [

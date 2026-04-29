@@ -78,11 +78,11 @@ export default function MobileNav({ onClose }: MobileNavProps) {
 
             <div className="mt-4 px-3">
               <Link
-                href="#cta"
+                href="/#cta"
                 onClick={onClose}
-                className="block w-full rounded-lg bg-brand-red px-5 py-3 text-center text-sm font-semibold text-bg-primary transition-all hover:shadow-[0_0_30px_rgba(0,240,255,0.3)]"
+                className="block w-full rounded-lg bg-brand-red px-5 py-3 text-center text-sm font-semibold text-white transition-all hover:bg-brand-red-strong hover:shadow-[0_0_24px_rgba(224,40,46,0.35)]"
               >
-                Get Started
+                Request Early Access
               </Link>
             </div>
           </div>

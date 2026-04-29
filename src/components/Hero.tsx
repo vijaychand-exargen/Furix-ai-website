@@ -48,7 +48,7 @@ export default function Hero() {
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <a
-              href="#cta"
+              href="/#cta"
               className="inline-flex items-center justify-center rounded-lg bg-brand-red px-6 py-3 text-base font-semibold text-bg-primary transition-all hover:shadow-[0_0_30px_rgba(0,240,255,0.3)]"
             >
               Request Early Access

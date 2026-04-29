@@ -8,7 +8,7 @@ export const servicesOverview: ProductPageContent = {
     headingAccent: "services",
     description:
       "From managed security operations to strategic advisory, our team delivers end-to-end cybersecurity services tailored to your risk profile and business objectives.",
-    primaryCTA: { label: "Talk to an Expert", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View Platform", href: "/platform" },
   },
   showcaseItems: [
@@ -126,7 +126,7 @@ export const managedServices: ServicePageContent = {
     headingAccent: "security operations",
     description:
       "Extend your security team with around-the-clock monitoring, detection, and response. Our managed services deliver enterprise-grade protection without the overhead of building an in-house SOC.",
-    primaryCTA: { label: "Contact Us", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View All Services", href: "/services" },
   },
   scope: [
@@ -222,7 +222,7 @@ export const vciso: ServicePageContent = {
     headingAccent: "leadership on demand",
     description:
       "Access seasoned CISO-level expertise without the full-time executive hire. Our vCISO service provides strategic security leadership tailored to your organization's stage and goals.",
-    primaryCTA: { label: "Contact Us", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View All Services", href: "/services" },
   },
   scope: [
@@ -318,7 +318,7 @@ export const vapt: ServicePageContent = {
     headingAccent: "before attackers do",
     description:
       "Our vulnerability assessment and penetration testing services combine automated scanning with expert manual testing to uncover security weaknesses across your entire attack surface.",
-    primaryCTA: { label: "Contact Us", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View All Services", href: "/services" },
   },
   scope: [
@@ -412,7 +412,7 @@ export const soc: ServicePageContent = {
     headingAccent: "center as a service",
     description:
       "Get a fully operational security operations center without the cost and complexity of building one. Our SOC analysts detect, investigate, and respond to threats in real time.",
-    primaryCTA: { label: "Contact Us", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View All Services", href: "/services" },
   },
   scope: [
@@ -508,7 +508,7 @@ export const consulting: ServicePageContent = {
     headingAccent: "& consulting",
     description:
       "Our security consultants help you design, build, and mature your security program with pragmatic strategies grounded in real-world experience and industry best practices.",
-    primaryCTA: { label: "Contact Us", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View All Services", href: "/services" },
   },
   scope: [
@@ -610,7 +610,7 @@ export const auditing: ServicePageContent = {
     headingAccent: "& assessment",
     description:
       "Gain clear visibility into your security posture with comprehensive audits that evaluate controls, identify gaps, and provide a roadmap to compliance and risk reduction.",
-    primaryCTA: { label: "Contact Us", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View All Services", href: "/services" },
   },
   scope: [
@@ -707,7 +707,7 @@ export const incidentResponse: ServicePageContent = {
     headingAccent: "response & recovery",
     description:
       "When a security incident strikes, every minute counts. Our incident response team provides swift containment, thorough investigation, and complete recovery to minimize business impact.",
-    primaryCTA: { label: "Contact Us", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View All Services", href: "/services" },
   },
   scope: [

@@ -8,7 +8,7 @@ export const platformOverview: ProductPageContent = {
     headingAccent: "Complete Cyber Defense",
     description:
       "Furix AI brings together asset discovery, vulnerability management, compliance automation, and AI-driven threat detection in a single agentless platform — giving your security team full visibility without the deployment overhead.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See Platform", href: "/platform" },
   },
   showcaseItems: [
@@ -123,7 +123,7 @@ export const assetInventory: ProductPageContent = {
     headingAccent: "Continuous Inventory",
     description:
       "You can't protect what you can't see. Furix AI automatically discovers and catalogs every asset across your cloud, on-prem, and hybrid environments — giving you a continuously updated, single source of truth.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See Platform", href: "/platform" },
   },
   showcaseItems: [
@@ -238,7 +238,7 @@ export const platformCompliance: ProductPageContent = {
     headingAccent: "25+ Frameworks",
     description:
       "Stop spending months preparing for audits. Furix AI continuously maps your security controls to regulatory requirements, collects evidence automatically, and identifies compliance gaps before auditors do.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See Platform", href: "/platform" },
   },
   showcaseItems: [
@@ -353,7 +353,7 @@ export const vulnerabilityManagement: ProductPageContent = {
     headingAccent: "Prioritization",
     description:
       "Not all vulnerabilities are equal. Furix AI combines CVSS scores with asset criticality, exploit availability, network exposure, and business context to surface the vulnerabilities that actually threaten your organization.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See Platform", href: "/platform" },
   },
   showcaseItems: [
@@ -450,7 +450,7 @@ export const aiRiskManagement: ProductPageContent = {
     headingAccent: "Intelligent Analysis",
     description:
       "Transform raw security data into actionable risk intelligence. Furix AI's risk engine continuously evaluates your organization's threat exposure, quantifies risk in business terms, and recommends the highest-impact actions.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See Platform", href: "/platform" },
   },
   showcaseItems: [
@@ -559,7 +559,7 @@ export const aiThreatDetection: ProductPageContent = {
     headingAccent: "Identification & Response",
     description:
       "Detect sophisticated threats that rule-based systems miss. Furix AI's threat detection engine uses behavioral analysis, anomaly detection, and threat intelligence correlation to identify attacks in real time.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See Platform", href: "/platform" },
   },
   showcaseItems: [
@@ -668,7 +668,7 @@ export const siem: ProductPageContent = {
     headingAccent: "Event Management",
     description:
       "Legacy SIEMs drown you in logs and alerts. Furix AI's next-gen SIEM combines high-performance log ingestion with AI-powered analysis, delivering actionable security insights instead of raw data.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See Platform", href: "/platform" },
   },
   showcaseItems: [
@@ -765,7 +765,7 @@ export const cloudSecurity: ProductPageContent = {
     headingAccent: "Management & Protection",
     description:
       "Secure your cloud infrastructure across AWS, Azure, and GCP from a single platform. Furix AI continuously monitors configurations, detects misconfigurations, and enforces security policies across every cloud account.",
-    primaryCTA: { label: "Request Early Access", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "See Platform", href: "/platform" },
   },
   showcaseItems: [

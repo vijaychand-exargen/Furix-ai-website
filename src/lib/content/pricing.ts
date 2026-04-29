@@ -14,7 +14,7 @@ export const pricingTiers: PricingTier[] = [
       "Community support",
       "Weekly reports",
     ],
-    cta: { label: "Get Started", href: "#cta" },
+    cta: { label: "Request Early Access", href: "/#cta" },
   },
   {
     name: "Professional",
@@ -34,7 +34,7 @@ export const pricingTiers: PricingTier[] = [
       "Priority support (4hr SLA)",
       "Daily reports & dashboards",
     ],
-    cta: { label: "Start Free Trial", href: "#cta" },
+    cta: { label: "Request Early Access", href: "/#cta" },
   },
   {
     name: "Enterprise",
@@ -53,7 +53,7 @@ export const pricingTiers: PricingTier[] = [
       "Custom reports & executive dashboards",
       "On-premise deployment option",
     ],
-    cta: { label: "Contact Sales", href: "#cta" },
+    cta: { label: "Email Us", href: "mailto:hello@furix.ai?subject=Furix%20AI%20%E2%80%94%20Request%20Early%20Access" },
   },
 ];
 
