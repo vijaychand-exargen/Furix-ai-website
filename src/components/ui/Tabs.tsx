@@ -24,7 +24,7 @@ export default function Tabs({ tabs, className = "" }: TabsProps) {
             onClick={() => setActive(i)}
             className={`rounded-md px-4 py-2 text-sm font-medium transition-all ${
               active === i
-                ? "bg-accent-cyan/10 text-accent-cyan"
+                ? "bg-brand-red/10 text-brand-red"
                 : "text-text-secondary hover:text-text-primary"
             }`}
           >

@@ -14,7 +14,7 @@ export const pricingTiers: PricingTier[] = [
       "Community support",
       "Weekly reports",
     ],
-    cta: { label: "Get Started", href: "#cta" },
+    cta: { label: "Request Early Access", href: "/#cta" },
   },
   {
     name: "Professional",
@@ -34,7 +34,7 @@ export const pricingTiers: PricingTier[] = [
       "Priority support (4hr SLA)",
       "Daily reports & dashboards",
     ],
-    cta: { label: "Start Free Trial", href: "#cta" },
+    cta: { label: "Request Early Access", href: "/#cta" },
   },
   {
     name: "Enterprise",
@@ -53,7 +53,7 @@ export const pricingTiers: PricingTier[] = [
       "Custom reports & executive dashboards",
       "On-premise deployment option",
     ],
-    cta: { label: "Contact Sales", href: "#cta" },
+    cta: { label: "Email Us", href: "mailto:hello@furix.ai?subject=Furix%20AI%20%E2%80%94%20Request%20Early%20Access" },
   },
 ];
 
@@ -98,7 +98,7 @@ export const pricingFAQ: FAQItem[] = [
   {
     question: "What compliance frameworks are included?",
     answer:
-      "Starter includes CIS v8.1, PCI-DSS 4.0, ISO 27001, NIST CSF 2.0, and SOC 2. Professional adds HIPAA, GDPR, SOX, CMMC, FedRAMP, DORA, NIS2, COBIT, CCPA, and CSPM. Enterprise includes all of these plus custom framework mapping.",
+      "Eight frameworks are mapped and live today: NIST 800-53 Rev 5, NIST CSF 2.0, SOC 2, ISO 27001, PCI-DSS 4.0, HIPAA, GDPR, and CIS v8.1. Starter includes CIS v8.1, PCI-DSS 4.0, ISO 27001, NIST CSF 2.0, and SOC 2. Professional adds NIST 800-53, HIPAA, and GDPR — plus our compliance roadmap (CMMC, FedRAMP, SOX, DORA, NIS2, COBIT, CCPA, CSPM) as each crosswalk seed lands. Enterprise includes everything plus custom framework mapping.",
   },
   {
     question: "How does auto-remediation work?",

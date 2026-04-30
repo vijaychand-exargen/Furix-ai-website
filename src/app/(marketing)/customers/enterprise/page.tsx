@@ -2,7 +2,7 @@ import AudienceTemplate from "@/components/templates/AudienceTemplate";
 import { enterprise } from "@/lib/content/customers";
 
 export const metadata = {
-  title: "Enterprise Security | Furix AI",
+  title: "Enterprise Security",
   description:
     "Autonomous security at enterprise scale. AI-powered detection, response, and compliance for organizations with 1,000+ employees and complex hybrid environments.",
 };

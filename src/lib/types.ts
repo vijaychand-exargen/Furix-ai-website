@@ -133,6 +133,8 @@ export interface ContentListingContent {
 }
 
 // ─── Compliance Framework ───
+export type FrameworkStatus = "live" | "coming-soon";
+
 export interface ComplianceFramework {
   slug: string;
   name: string;
@@ -141,4 +143,9 @@ export interface ComplianceFramework {
   categories: string[];
   keyRequirements: string[];
   howWeHelp: string[];
+  /** Defaults to "coming-soon" when omitted. Flip to "live" once the backend
+   *  crosswalk seed for this framework lands. */
+  status?: FrameworkStatus;
+  /** Optional public-facing target date for "coming-soon" frameworks. */
+  eta?: string;
 }

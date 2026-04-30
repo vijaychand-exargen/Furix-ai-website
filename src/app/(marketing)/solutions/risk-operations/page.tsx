@@ -2,7 +2,7 @@ import ProductDetailTemplate from "@/components/templates/ProductDetailTemplate"
 import { riskOperations } from "@/lib/content/solutions";
 
 export const metadata = {
-  title: "Risk Operations | Furix AI",
+  title: "Risk Operations",
   description:
     "Centralize risk visibility across your entire digital estate with AI-powered risk aggregation, prioritization, and operational workflows.",
 };

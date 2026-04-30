@@ -21,10 +21,10 @@ export default function ProcessSteps({ badge, heading, steps }: ProcessStepsProp
             <ScrollReveal key={i} delay={i * 0.2} direction="right">
               <div className="relative">
                 {i < steps.length - 1 && (
-                  <div className="absolute right-0 top-9 hidden h-px w-6 translate-x-full bg-gradient-to-r from-accent-cyan/40 to-transparent md:block" />
+                  <div className="absolute right-0 top-9 hidden h-px w-6 translate-x-full bg-gradient-to-r from-brand-red/40 to-transparent md:block" />
                 )}
                 <div className="glass rounded-xl p-6">
-                  <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-accent-cyan/10 font-mono text-base font-bold text-accent-cyan">
+                  <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-brand-red/10 font-mono text-base font-bold text-brand-red">
                     {step.number}
                   </div>
                   <h3 className="font-display text-xl font-semibold text-text-primary">

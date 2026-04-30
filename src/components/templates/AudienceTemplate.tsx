@@ -70,7 +70,7 @@ export default function AudienceTemplate({ content }: AudienceTemplateProps) {
       <CTABanner
         heading="See how Furix fits your organization"
         description="Get a personalized demo tailored to your industry and team size."
-        primaryCTA={{ label: "Request a Demo", href: "#cta" }}
+        primaryCTA={{ label: "Request Early Access", href: "/#cta" }}
         secondaryCTA={{ label: "View Pricing", href: "/pricing" }}
       />
     </>

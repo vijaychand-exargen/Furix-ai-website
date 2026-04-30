@@ -2,7 +2,7 @@ import ProductDetailTemplate from "@/components/templates/ProductDetailTemplate"
 import { cloudSecurity } from "@/lib/content/platform";
 
 export const metadata = {
-  title: "Cloud Security | Furix AI",
+  title: "Cloud Security",
   description:
     "Multi-cloud posture management and protection across AWS, Azure, and GCP with 1,000+ security checks and auto-remediation.",
 };

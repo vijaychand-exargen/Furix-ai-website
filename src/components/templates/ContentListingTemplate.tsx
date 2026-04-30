@@ -15,7 +15,7 @@ export default function ContentListingTemplate({ content }: ContentListingTempla
       <CTABanner
         heading="Stay ahead of threats"
         description="Get the latest security intelligence delivered to your inbox."
-        primaryCTA={{ label: "Subscribe", href: "#cta" }}
+        primaryCTA={{ label: "Subscribe", href: "/#cta" }}
       />
     </>
   );

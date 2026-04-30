@@ -2,7 +2,7 @@ import ContentListingTemplate from "@/components/templates/ContentListingTemplat
 import { resourcesHub } from "@/lib/content/resources";
 
 export const metadata = {
-  title: "Resources | Furix AI",
+  title: "Resources",
   description: "Explore security research, threat intelligence, customer stories, and expert insights from Furix AI.",
 };
 

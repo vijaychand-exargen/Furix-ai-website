@@ -2,7 +2,7 @@ import ProductDetailTemplate from "@/components/templates/ProductDetailTemplate"
 import { solutionsCompliance } from "@/lib/content/solutions";
 
 export const metadata = {
-  title: "Compliance Automation | Furix AI",
+  title: "Compliance Automation",
   description:
     "Automate evidence collection, control mapping, and audit preparation across 30+ compliance frameworks. Stay audit-ready year-round.",
 };

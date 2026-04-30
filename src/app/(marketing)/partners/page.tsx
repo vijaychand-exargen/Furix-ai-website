@@ -65,7 +65,7 @@ const partnerSteps: ProcessStep[] = [
 ];
 
 export const metadata = {
-  title: "Partner Program | Furix AI",
+  title: "Partner Program",
   description: "Join the Furix AI MSP Partner Program. Earn recurring revenue while delivering enterprise-grade security to your clients.",
 };
 
@@ -77,8 +77,8 @@ export default function PartnersPage() {
         heading="Grow your security practice"
         headingAccent="with Furix AI"
         description="Join our MSP Partner Program and deliver enterprise-grade vulnerability management and compliance automation to your clients while building recurring revenue."
-        primaryCTA={{ label: "Apply Now", href: "#cta" }}
-        secondaryCTA={{ label: "Download Partner Guide", href: "#cta" }}
+        primaryCTA={{ label: "Request Early Access", href: "/#cta" }}
+        secondaryCTA={{ label: "Email Us", href: "mailto:hello@furix.ai?subject=Furix%20AI%20%E2%80%94%20Partner%20Program%20Enquiry" }}
         centered
       />
 
@@ -98,8 +98,8 @@ export default function PartnersPage() {
       <CTABanner
         heading="Ready to partner with Furix AI?"
         description="Apply today and start delivering next-generation security to your clients within weeks."
-        primaryCTA={{ label: "Apply to Partner Program", href: "#cta" }}
-        secondaryCTA={{ label: "Talk to Partner Team", href: "#cta" }}
+        primaryCTA={{ label: "Request Early Access", href: "/#cta" }}
+        secondaryCTA={{ label: "Email Us", href: "mailto:hello@furix.ai?subject=Furix%20AI%20%E2%80%94%20Partner%20Program%20Enquiry" }}
       />
     </>
   );

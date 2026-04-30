@@ -33,7 +33,7 @@ export default function MegaMenuPanel({ item, onMouseEnter }: MegaMenuPanelProps
                     href={link.href}
                     className="group block rounded-lg px-3 py-2.5 transition-colors hover:bg-bg-secondary/50"
                   >
-                    <p className="text-sm font-medium text-text-primary group-hover:text-accent-cyan transition-colors">
+                    <p className="text-sm font-medium text-text-primary group-hover:text-brand-red transition-colors">
                       {link.label}
                     </p>
                     {link.description && (

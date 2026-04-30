@@ -11,7 +11,7 @@ export const customersOverview: ProductPageContent = {
     headingAccent: "every size",
     description:
       "From lean startups to global enterprises and government agencies, Furix AI delivers autonomous security that scales with your organization.",
-    primaryCTA: { label: "Request a Demo", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View Pricing", href: "/pricing" },
   },
   showcaseItems: [
@@ -109,7 +109,7 @@ export const smallBusiness: AudiencePageContent = {
     headingAccent: "growing teams",
     description:
       "You shouldn't need a 10-person security team to stay protected. Furix AI gives companies with 1-100 employees the same autonomous defense that large enterprises rely on — at a fraction of the cost.",
-    primaryCTA: { label: "Request a Demo", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View Pricing", href: "/pricing" },
   },
   painPoints: [
@@ -193,7 +193,7 @@ export const mediumBusiness: AudiencePageContent = {
     headingAccent: "your growth",
     description:
       "As your team grows from 100 to 1,000 employees, your attack surface grows even faster. Furix AI adapts automatically so your security posture strengthens with every new hire, service, and cloud account.",
-    primaryCTA: { label: "Request a Demo", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View Pricing", href: "/pricing" },
   },
   painPoints: [
@@ -283,7 +283,7 @@ export const enterprise: AudiencePageContent = {
     headingAccent: "enterprise scale",
     description:
       "Organizations with 1,000+ employees face threat landscapes that demand more than traditional tools. Furix AI delivers autonomous detection, response, and compliance across the most complex environments on earth.",
-    primaryCTA: { label: "Request a Demo", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View Pricing", href: "/pricing" },
   },
   painPoints: [
@@ -373,7 +373,7 @@ export const government: AudiencePageContent = {
     headingAccent: "the public sector",
     description:
       "Government agencies face unique threats and strict regulatory mandates. Furix AI delivers FedRAMP-ready, FISMA-aligned autonomous security built for the mission-critical demands of public sector IT.",
-    primaryCTA: { label: "Request a Demo", href: "#cta" },
+    primaryCTA: { label: "Request Early Access", href: "/#cta" },
     secondaryCTA: { label: "View Pricing", href: "/pricing" },
   },
   painPoints: [
@@ -425,7 +425,7 @@ export const government: AudiencePageContent = {
       icon: "ClipboardCheck",
       title: "Automated NIST 800-53 Mapping",
       description:
-        "Continuously assess and document compliance against NIST 800-53, FISMA, CMMC, and CJIS with zero manual spreadsheet work.",
+        "Continuously assess and document compliance against NIST 800-53 Rev 5 and NIST CSF 2.0 today, with FedRAMP, FISMA, CMMC, and CJIS mapping shipping next — all anchored to Furix's in-house SCF crosswalk.",
     },
     {
       icon: "TrendingUp",

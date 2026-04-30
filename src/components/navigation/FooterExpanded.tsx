@@ -12,11 +12,11 @@ export default function FooterExpanded() {
           <div className="md:col-span-1">
             <Link href="/" className="inline-block">
               <Image
-                src="/furix-logo-new.jpeg"
+                src="/furix-logo-2026.jpeg"
                 alt="Furix AI"
-                width={160}
-                height={53}
-                className="h-10 w-auto mix-blend-lighten"
+                width={1122}
+                height={1402}
+                className="h-24 w-auto mix-blend-lighten"
               />
             </Link>
             <p className="mt-3 text-sm text-text-secondary">

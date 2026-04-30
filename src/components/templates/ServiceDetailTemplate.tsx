@@ -32,7 +32,7 @@ export default function ServiceDetailTemplate({ content }: ServiceDetailTemplate
                   <ul className="space-y-3">
                     {group.items.map((item, j) => (
                       <li key={j} className="flex items-start gap-3">
-                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-cyan" />
+                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand-red" />
                         <span className="text-sm text-text-secondary">{item}</span>
                       </li>
                     ))}
@@ -59,7 +59,7 @@ export default function ServiceDetailTemplate({ content }: ServiceDetailTemplate
       <CTABanner
         heading="Let's discuss your security needs"
         description="Talk to our team about how we can help protect your organization."
-        primaryCTA={{ label: "Contact Us", href: "#cta" }}
+        primaryCTA={{ label: "Request Early Access", href: "/#cta" }}
         secondaryCTA={{ label: "View All Services", href: "/services" }}
       />
     </>

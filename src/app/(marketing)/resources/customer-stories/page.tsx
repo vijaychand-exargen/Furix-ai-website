@@ -2,7 +2,7 @@ import ContentListingTemplate from "@/components/templates/ContentListingTemplat
 import { customerStories } from "@/lib/content/resources";
 
 export const metadata = {
-  title: "Customer Stories | Furix AI",
+  title: "Customer Stories",
   description: "See how organizations across industries use Furix AI to reduce risk, achieve compliance, and strengthen their security posture.",
 };
 

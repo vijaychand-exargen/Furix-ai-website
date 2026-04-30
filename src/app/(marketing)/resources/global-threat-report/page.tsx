@@ -2,7 +2,7 @@ import ContentListingTemplate from "@/components/templates/ContentListingTemplat
 import { globalThreatReport } from "@/lib/content/resources";
 
 export const metadata = {
-  title: "Global Threat Report | Furix AI",
+  title: "Global Threat Report",
   description: "Annual analysis of the global threat landscape with trends, statistics, and forecasts.",
 };
 

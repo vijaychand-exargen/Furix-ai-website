@@ -8,27 +8,24 @@ export default function ComplianceBadges() {
   const doubled = [...COMPLIANCE_FRAMEWORKS, ...COMPLIANCE_FRAMEWORKS];
 
   return (
-    <section className="relative py-24 md:py-32">
+    <section className="relative py-24 md:py-28 border-y border-border-subtle bg-surface-1/40">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <ScrollReveal>
-          <p className="mb-2 text-center font-mono text-xs tracking-wider text-accent-cyan uppercase">
-            COMPLIANCE
-          </p>
-          <h2 className="text-center font-display text-3xl font-bold text-text-primary md:text-4xl lg:text-5xl">
+          <p className="text-center font-mono text-[11px] uppercase tracking-[0.14em] text-fg-subtle">
             Maps to the frameworks you care about
-          </h2>
+          </p>
         </ScrollReveal>
       </div>
 
-      <div className="mt-12 overflow-hidden">
-        <div className="animate-marquee flex w-max gap-5">
+      <div className="mt-10 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
+        <div className="animate-marquee flex w-max gap-3">
           {doubled.map((framework, i) => (
             <div
               key={i}
-              className="flex items-center gap-3 rounded-lg border border-border-custom/50 bg-bg-secondary/30 px-6 py-3"
+              className="flex items-center gap-2.5 rounded-full border border-border-default bg-surface-2/60 px-5 py-2"
             >
-              <Shield className="h-4 w-4 text-accent-cyan/60" />
-              <span className="whitespace-nowrap font-mono text-sm text-text-secondary">
+              <Shield className="h-3.5 w-3.5 text-fg-subtle" strokeWidth={1.5} />
+              <span className="whitespace-nowrap font-mono text-[12px] tracking-[0.04em] text-fg-muted">
                 {framework}
               </span>
             </div>
