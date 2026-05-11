@@ -17,7 +17,7 @@ export default async function OGImage({ params }: Props) {
 
   // Load transparent logo PNG so it composites onto the dark canvas
   const logoBuffer = await readFile(
-    join(process.cwd(), "public", "furix-logo-2026.png")
+    join(process.cwd(), "public", "furix-logo.png")
   );
   const logoSrc = `data:image/png;base64,${logoBuffer.toString("base64")}`;
 

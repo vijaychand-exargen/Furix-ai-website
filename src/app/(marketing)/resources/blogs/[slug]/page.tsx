@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import {
   ArticleMasthead,
@@ -8,7 +9,7 @@ import {
   RelatedArticles,
   ShareKit,
 } from "@/components/blog";
-import { getArticle, ARTICLES, RELATED_ARTICLES } from "@/lib/blog";
+import { getArticle, ARTICLES } from "@/lib/blog";
 import type { ArticleSummary } from "@/lib/blog";
 
 interface BlogPostPageProps {
@@ -26,7 +27,18 @@ export async function generateMetadata({ params }: BlogPostPageProps) {
   return {
     title: `${article.title} | Furix Feed`,
     description: article.description,
+    openGraph: {
+      title: article.title,
+      description: article.description,
+      images: [{ url: article.hero.src }],
+    },
   };
+}
+
+function toSummary(a: (typeof ARTICLES)[number]): ArticleSummary {
+  const { body, ...rest } = a;
+  void body;
+  return rest as ArticleSummary;
 }
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
@@ -36,32 +48,66 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   const url = `https://furix.ai/resources/blogs/${article.slug}`;
 
+  // Other articles for the "More from Furix Feed" section
+  const related = ARTICLES.filter((a) => a.slug !== slug).map(toSummary);
+
   return (
     <>
+      {/* ── Text-only masthead ── */}
       <ArticleMasthead article={article} />
 
-      <div className="mx-auto max-w-7xl px-6 lg:px-8 pb-20">
-        <div className="grid gap-10 lg:grid-cols-[1fr_220px] lg:gap-16">
-          <article className="lg:max-w-[720px]">
-            <ArticleByline
-              author={article.author}
-              publishedAt={article.publishedAt}
-              updatedAt={article.updatedAt}
-              readTime={article.readTime}
-            />
+      {/* ── Article layout ── */}
+      <div className="mx-auto max-w-[1100px] px-6 lg:px-8 pb-24">
+        <div className="grid gap-16 lg:grid-cols-[1fr_200px]">
 
+          {/* ── Left: article content ── */}
+          <article className="min-w-0">
+
+            {/* Hero image — constrained, right-sized */}
+            {article.hero?.src && (
+              <div className="relative mt-10 aspect-[16/9] w-full overflow-hidden rounded-xl border border-border-subtle">
+                <Image
+                  src={article.hero.src}
+                  alt={article.hero.alt}
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 780px, 100vw"
+                  className="object-cover"
+                />
+              </div>
+            )}
+
+            {/* Byline */}
+            <div className="mt-8">
+              <ArticleByline
+                author={article.author}
+                publishedAt={article.publishedAt}
+                updatedAt={article.updatedAt}
+                readTime={article.readTime}
+              />
+            </div>
+
+            {/* Body */}
             <div className="mt-10">
               <ArticleBody blocks={article.body} />
-              <NewsletterInline />
-              <ShareKit article={(({ body, ...rest }) => { void body; return rest as ArticleSummary; })(article)} />
             </div>
+
+            {/* Newsletter CTA */}
+            <NewsletterInline />
+
+            {/* Share kit */}
+            <ShareKit
+              article={toSummary(article)}
+            />
           </article>
 
+          {/* ── Right: sticky table of contents ── */}
           <ReadingRail blocks={article.body} url={url} title={article.title} />
         </div>
       </div>
 
-      <RelatedArticles articles={RELATED_ARTICLES} />
+      {/* ── Related articles ── */}
+      {related.length > 0 && <RelatedArticles articles={related} />}
     </>
   );
 }

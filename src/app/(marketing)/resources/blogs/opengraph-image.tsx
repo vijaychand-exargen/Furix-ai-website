@@ -8,7 +8,7 @@ export const alt = "Furix Feed — the security newsletter";
 
 export default async function OGImage() {
   const logoBuffer = await readFile(
-    join(process.cwd(), "public", "furix-logo-2026.png")
+    join(process.cwd(), "public", "furix-logo.png")
   );
   const logoSrc = `data:image/png;base64,${logoBuffer.toString("base64")}`;
 

@@ -15,7 +15,7 @@ export async function GET(_req: Request, ctx: Ctx) {
   if (!article) return new Response("Not found", { status: 404 });
 
   const logoBuffer = await readFile(
-    join(process.cwd(), "public", "furix-logo-2026.png")
+    join(process.cwd(), "public", "furix-logo.png")
   );
   const logoSrc = `data:image/png;base64,${logoBuffer.toString("base64")}`;
 

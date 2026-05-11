@@ -11,31 +11,38 @@ interface Props {
 
 export function ArticleByline({ author, publishedAt, updatedAt, readTime }: Props) {
   return (
-    <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between border-y border-border-subtle py-5">
+    <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between border-y border-border-subtle py-4">
+      {/* Author */}
       <div className="flex items-center gap-3">
-        <AuthorAvatar initials={author.initials} />
+        <AuthorAvatar initials={author.initials} size="md" />
         <div className="leading-tight">
-          <div className="text-sm text-fg font-medium">{author.name}</div>
-          <div className="font-mono text-[11px] uppercase tracking-[0.12em] text-fg-subtle mt-0.5">
+          <div className="text-[13px] font-semibold text-fg">{author.name}</div>
+          <div className="font-mono text-[10px] uppercase tracking-[0.12em] text-fg-subtle mt-0.5">
             {author.role}
           </div>
         </div>
       </div>
 
-      <div className="flex flex-wrap gap-x-6 gap-y-3 font-mono text-[10px] uppercase tracking-[0.14em]">
-        <BylineMeta label="Published" value={formatDate(publishedAt)} />
-        {updatedAt && <BylineMeta label="Updated" value={formatDateTime(updatedAt)} />}
-        <BylineMeta label="Read" value={readTime} />
+      {/* Meta */}
+      <div className="flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[10px] uppercase tracking-[0.13em] text-fg-subtle">
+        <span>
+          <span className="text-fg-subtle/60 mr-1.5">Published</span>
+          <span className="text-fg-muted">{formatDate(publishedAt)}</span>
+        </span>
+        {updatedAt && (
+          <span>
+            <span className="text-fg-subtle/60 mr-1.5">Updated</span>
+            <span className="text-fg-muted">{formatDateTime(updatedAt)}</span>
+          </span>
+        )}
+        <span className="flex items-center gap-1.5">
+          <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden>
+            <circle cx="6" cy="6" r="5" stroke="currentColor" strokeWidth="1.25" />
+            <path d="M6 3.5V6.5L7.5 8" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+          {readTime}
+        </span>
       </div>
-    </div>
-  );
-}
-
-function BylineMeta({ label, value }: { label: string; value: string }) {
-  return (
-    <div className="flex flex-col leading-none">
-      <span className="text-fg-subtle">{label}</span>
-      <span className="text-fg mt-1.5">{value}</span>
     </div>
   );
 }

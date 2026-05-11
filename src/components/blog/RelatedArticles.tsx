@@ -3,24 +3,22 @@ import type { ArticleSummary } from "@/lib/blog";
 
 interface Props {
   articles: ArticleSummary[];
-  heading?: string;
 }
 
-export function RelatedArticles({ articles, heading = "More from Furix Feed" }: Props) {
+export function RelatedArticles({ articles }: Props) {
+  if (articles.length === 0) return null;
+
   return (
-    <section className="relative py-20 md:py-24 border-t border-border-subtle">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="flex items-baseline gap-3">
+    <section className="border-t border-border-subtle bg-surface-1/30">
+      <div className="mx-auto max-w-[1100px] px-6 lg:px-8 py-20">
+        <div className="flex items-center gap-3 mb-10">
           <span className="h-px w-8 bg-brand-red" />
-          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-brand-red">
-            More articles
+          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-red">
+            More from Furix Feed
           </p>
         </div>
-        <h2 className="mt-3 text-[32px] sm:text-[40px] font-semibold tracking-[-0.018em] text-fg leading-tight">
-          {heading}
-        </h2>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 sm:grid-cols-2">
           {articles.map((a) => (
             <ArticleCard key={a.slug} article={a} />
           ))}
