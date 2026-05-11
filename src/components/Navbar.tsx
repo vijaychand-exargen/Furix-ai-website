@@ -28,7 +28,7 @@ export default function Navbar() {
       <div className={`mx-auto flex max-w-7xl items-center justify-between px-6 lg:px-8 transition-all duration-300 ${scrolled ? "py-2" : "py-3"}`}>
         <a href="#" className="flex items-center">
           <Image
-            src="/furix-logo-2026.jpeg"
+            src="/Furix-logo-new.jpeg"
             alt="Furix AI"
             width={1122}
             height={1402}

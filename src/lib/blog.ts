@@ -54,9 +54,9 @@ export interface Article extends ArticleSummary {
 }
 
 const AUTHORS: Record<string, Author> = {
-  aisha: { initials: "AR", name: "Aisha Rahman", role: "Lead Threat Analyst" },
-  priya: { initials: "PK", name: "Priya Kapoor", role: "Vulnerability Research" },
-  maya: { initials: "MV", name: "Maya Verma", role: "AI Security Lead" },
+  aisha: { initials: "FX", name: "Furix AI Team", role: "Lead Threat Analyst" },
+  priya: { initials: "FX", name: "Furix AI Team", role: "Vulnerability Research" },
+  maya: { initials: "FX", name: "Furix AI Team", role: "AI Security Lead" },
 };
 
 
@@ -105,7 +105,7 @@ export const ARTICLES: Article[] = [
       {
         type: "pullquote",
         text: "A double-free in a default-enabled protocol handler like HTTP/2 represents the highest-impact class of web server vulnerability. No authentication barrier, no special endpoint — just a malformed stream reset sequence is sufficient.",
-        attribution: "Priya Kapoor, Vulnerability Research · Furix Feed",
+        attribution: "Furix AI Team, Vulnerability Research · Furix Feed",
       },
       {
         type: "h2",

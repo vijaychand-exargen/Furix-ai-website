@@ -26,7 +26,7 @@ export function FurixStamp({ className, size = "md" }: Props) {
           style={{ background: "rgba(224,40,46,0.55)" }}
         />
         <Image
-          src="/furix-logo-2026.jpeg"
+          src="/Furix-logo-new.jpeg"
           alt="Furix"
           width={80}
           height={80}

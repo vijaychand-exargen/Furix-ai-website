@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 md:flex-row lg:px-8">
         <div>
           <Image
-            src="/furix-logo-2026.jpeg"
+            src="/Furix-logo-new.jpeg"
             alt="Furix AI"
             width={1122}
             height={1402}

@@ -12,7 +12,7 @@ export default function FooterExpanded() {
           <div className="md:col-span-1">
             <Link href="/" className="inline-block">
               <Image
-                src="/furix-logo-2026.jpeg"
+                src="/Furix-logo-new.jpeg"
                 alt="Furix AI"
                 width={1122}
                 height={1402}

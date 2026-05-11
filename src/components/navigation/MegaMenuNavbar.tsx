@@ -55,30 +55,15 @@ export default function MegaMenuNavbar() {
         onMouseLeave={handleMouseLeave}
       >
         <div className={`mx-auto flex max-w-7xl items-center justify-between px-4 lg:px-6 transition-all duration-300 ${scrolled ? "py-2" : "py-3"}`}>
-          <Link href="/" className="relative flex items-center group">
-            {/* Dark pill container — keeps the dark JPEG logo legible on white navbar */}
-            <span className={`relative flex items-center justify-center rounded-xl bg-[#09090E] transition-all duration-300 overflow-hidden ${scrolled ? "p-1 shadow-md" : "p-1.5 shadow-lg"}`}
-              style={{ boxShadow: "0 2px 12px rgba(0,0,0,0.18), 0 0 0 1px rgba(0,0,0,0.08)" }}
-            >
-              {/* Subtle red glow inside the pill */}
-              <span
-                aria-hidden
-                className="absolute inset-0 -z-10 opacity-60 group-hover:opacity-90 transition-opacity duration-[var(--dur-default)]"
-                style={{
-                  background:
-                    "radial-gradient(ellipse 80% 70% at center, rgba(224,40,46,0.55), rgba(224,40,46,0.18) 50%, transparent 80%)",
-                  filter: "blur(12px)",
-                }}
-              />
-              <Image
-                src="/furix-logo-2026.jpeg"
-                alt="Furix AI"
-                width={1122}
-                height={1402}
-                className={`relative w-auto rounded-lg transition-all duration-300 [filter:brightness(1.08)_contrast(1.06)] mix-blend-lighten ${scrolled ? "h-16" : "h-24"}`}
-                priority
-              />
-            </span>
+          <Link href="/" className="relative flex items-center">
+            <Image
+              src="/Furix-logo-new.jpeg"
+              alt="Furix AI"
+              width={1122}
+              height={1402}
+              className={`w-auto transition-all duration-300 ${scrolled ? "h-16" : "h-24"}`}
+              priority
+            />
           </Link>
 
           {/* Desktop Nav */}
