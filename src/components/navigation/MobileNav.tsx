@@ -26,7 +26,7 @@ export default function MobileNav({ onClose }: MobileNavProps) {
         animate={{ x: 0 }}
         exit={{ x: "100%" }}
         transition={{ type: "spring", damping: 30, stiffness: 300 }}
-        className="absolute right-0 top-0 h-full w-80 max-w-[85vw] overflow-y-auto border-l border-border-custom/50 bg-bg-primary"
+        className="absolute right-0 top-0 h-full w-80 max-w-[85vw] overflow-y-auto border-l border-border-default bg-surface-0"
       >
         <div className="px-6 pt-20 pb-8">
           <div className="space-y-1">

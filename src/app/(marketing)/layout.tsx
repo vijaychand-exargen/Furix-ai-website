@@ -1,6 +1,5 @@
 import MegaMenuNavbar from "@/components/navigation/MegaMenuNavbar";
 import FooterExpanded from "@/components/navigation/FooterExpanded";
-import StatusBar from "@/components/navigation/StatusBar";
 
 export default function MarketingLayout({
   children,
@@ -9,7 +8,6 @@ export default function MarketingLayout({
 }) {
   return (
     <>
-      <StatusBar />
       <MegaMenuNavbar />
       <main>{children}</main>
       <FooterExpanded />

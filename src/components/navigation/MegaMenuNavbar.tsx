@@ -45,45 +45,40 @@ export default function MegaMenuNavbar() {
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.5, ease: "easeOut" }}
-        className={`fixed top-[28px] left-0 right-0 z-50 transition-all duration-300 border-b ${
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b ${
           activeMenu
             ? "bg-surface-0 border-border-default"
             : scrolled
-              ? "bg-surface-0/85 backdrop-blur-xl border-border-subtle"
-              : "bg-gradient-to-b from-surface-0 to-surface-0/80 border-transparent"
+              ? "bg-surface-0/90 backdrop-blur-xl border-border-default"
+              : "bg-surface-0/80 backdrop-blur-md border-transparent"
         }`}
         onMouseLeave={handleMouseLeave}
       >
         <div className={`mx-auto flex max-w-7xl items-center justify-between px-4 lg:px-6 transition-all duration-300 ${scrolled ? "py-2" : "py-3"}`}>
           <Link href="/" className="relative flex items-center group">
-            {/* Outer ambient red glow — separates the dark JPEG logo from
-                the dark navbar. Always visible, intensifies on hover. */}
-            <span
-              aria-hidden
-              className="absolute inset-0 -z-10 opacity-90 group-hover:opacity-100 transition-opacity duration-[var(--dur-default)]"
-              style={{
-                background:
-                  "radial-gradient(ellipse 80% 70% at center, rgba(224,40,46,0.65), rgba(224,40,46,0.25) 40%, transparent 75%)",
-                filter: "blur(24px)",
-              }}
-            />
-            {/* Tight red rim glow right at the logo edge */}
-            <span
-              aria-hidden
-              className="absolute inset-2 -z-10 rounded-lg opacity-70 group-hover:opacity-100 transition-opacity duration-[var(--dur-default)]"
-              style={{
-                boxShadow:
-                  "0 0 24px 4px rgba(224,40,46,0.45), inset 0 0 12px rgba(224,40,46,0.20)",
-              }}
-            />
-            <Image
-              src="/furix-logo-2026.jpeg"
-              alt="Furix AI"
-              width={1122}
-              height={1402}
-              className={`relative w-auto rounded-lg transition-all duration-300 [filter:brightness(1.08)_contrast(1.06)] ${scrolled ? "h-20" : "h-32"}`}
-              priority
-            />
+            {/* Dark pill container — keeps the dark JPEG logo legible on white navbar */}
+            <span className={`relative flex items-center justify-center rounded-xl bg-[#09090E] transition-all duration-300 overflow-hidden ${scrolled ? "p-1 shadow-md" : "p-1.5 shadow-lg"}`}
+              style={{ boxShadow: "0 2px 12px rgba(0,0,0,0.18), 0 0 0 1px rgba(0,0,0,0.08)" }}
+            >
+              {/* Subtle red glow inside the pill */}
+              <span
+                aria-hidden
+                className="absolute inset-0 -z-10 opacity-60 group-hover:opacity-90 transition-opacity duration-[var(--dur-default)]"
+                style={{
+                  background:
+                    "radial-gradient(ellipse 80% 70% at center, rgba(224,40,46,0.55), rgba(224,40,46,0.18) 50%, transparent 80%)",
+                  filter: "blur(12px)",
+                }}
+              />
+              <Image
+                src="/furix-logo-2026.jpeg"
+                alt="Furix AI"
+                width={1122}
+                height={1402}
+                className={`relative w-auto rounded-lg transition-all duration-300 [filter:brightness(1.08)_contrast(1.06)] mix-blend-lighten ${scrolled ? "h-16" : "h-24"}`}
+                priority
+              />
+            </span>
           </Link>
 
           {/* Desktop Nav */}

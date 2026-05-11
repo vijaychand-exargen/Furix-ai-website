@@ -4,7 +4,7 @@ import { FOOTER_SECTIONS } from "@/lib/navigation";
 
 export default function FooterExpanded() {
   return (
-    <footer className="border-t border-border-custom/50">
+    <footer className="border-t border-border-default bg-surface-1">
       <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
         {/* Top: Logo + Columns */}
         <div className="grid gap-12 md:grid-cols-6">
@@ -16,7 +16,7 @@ export default function FooterExpanded() {
                 alt="Furix AI"
                 width={1122}
                 height={1402}
-                className="h-24 w-auto mix-blend-lighten"
+                className="h-24 w-auto rounded-xl"
               />
             </Link>
             <p className="mt-3 text-sm text-text-secondary">

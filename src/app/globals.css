@@ -1,49 +1,59 @@
 @import "tailwindcss";
 
 /* =========================================================
-   Furix AI Design System — v1
-   Canonical tokens. Old tokens kept as aliases for back-compat.
+   Furix AI Design System — v2
+   Light theme (molten red) with .dark variant for
+   navbar, footer, hero sphere, and other explicitly-dark zones.
    ========================================================= */
 
 :root {
-  /* === Surfaces (dark-mode native) === */
-  --surface-0: #0a0a0f;        /* page bg */
-  --surface-1: #11111a;        /* card */
-  --surface-2: #16161f;        /* elevated card */
-  --surface-3: #1e1e2a;        /* popover/modal */
-  --surface-4: #25252f;        /* hover-elevated */
+  /* === Surfaces (light-mode native) === */
+  --surface-0: #FDFDFE;        /* page bg */
+  --surface-1: #F5F5F8;        /* card */
+  --surface-2: #ECECF0;        /* elevated card */
+  --surface-3: #E4E4E9;        /* popover/modal */
+  --surface-4: #DCDCE3;        /* hover-elevated */
 
   /* === Borders === */
-  --border-subtle: rgba(255, 255, 255, 0.06);
-  --border-default: rgba(255, 255, 255, 0.10);
-  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-subtle: rgba(0, 0, 0, 0.05);
+  --border-default: rgba(0, 0, 0, 0.09);
+  --border-strong: rgba(0, 0, 0, 0.16);
 
   /* === Text === */
-  --text-primary: #f5f5f7;
-  --text-secondary: #a1a1aa;
-  --text-muted: #71717a;
-  --text-disabled: #52525b;
+  --text-primary: #0D0D12;
+  --text-secondary: #4C4C5A;
+  --text-muted: #6C6C7E;
+  --text-disabled: #9C9CAE;
 
-  /* === Brand (from logo) === */
-  --brand-red: #e0282e;
-  --brand-red-strong: #ff3d43;
-  --brand-red-glow: rgba(224, 40, 46, 0.45);
-  --brand-red-bg: rgba(224, 40, 46, 0.10);
-  --brand-silver: #c8ccd0;
-  --brand-silver-bright: #e8eaec;
+  /* === Brand — Molten Red palette === */
+  --brand-red: #C91B21;
+  --brand-red-strong: #E0282E;
+  --brand-red-glow: rgba(201, 27, 33, 0.28);
+  --brand-red-bg: rgba(201, 27, 33, 0.07);
+  --brand-silver: #8C8FA6;
+  --brand-silver-bright: #C0C3D8;
+
+  /* === Molten gradient stops === */
+  --molten-1: #A01020;
+  --molten-2: #C91B21;
+  --molten-3: #D9431E;
+  --molten-4: #E8611A;
+  --molten-5: #F07A16;
+  --gradient-molten: linear-gradient(135deg, #A01020 0%, #C91B21 28%, #D9431E 58%, #E8611A 82%, #F07A16 100%);
+  --gradient-molten-subtle: linear-gradient(135deg, rgba(160,16,32,0.08) 0%, rgba(240,122,22,0.08) 100%);
 
   /* === Semantic state === */
-  --critical: #e0282e;
-  --warning: #f59e0b;
-  --success: #10b981;
-  --info: #7c8cff;             /* indigo, NOT cyan */
+  --critical: #C91B21;
+  --warning: #D97706;
+  --success: #059669;
+  --info: #4F46E5;
 
   /* === Severity ramp (data-driven badges) === */
-  --sev-critical: #ff3d43;
-  --sev-high: #f59e0b;
-  --sev-medium: #ffd43b;
-  --sev-low: #6ee7b7;
-  --sev-info: #7c8cff;
+  --sev-critical: #C91B21;
+  --sev-high: #D9431E;
+  --sev-medium: #E8611A;
+  --sev-low: #059669;
+  --sev-info: #4F46E5;
 
   /* === Radius === */
   --radius-xs: 4px;
@@ -51,6 +61,7 @@
   --radius-md: 8px;
   --radius-lg: 12px;
   --radius-xl: 16px;
+  --radius-2xl: 24px;
   --radius-pill: 9999px;
 
   /* === Motion === */
@@ -60,26 +71,79 @@
   --dur-default: 200ms;
   --dur-sequenced: 320ms;
 
-  /* === Shadow (subtle, dark-tuned) === */
+  /* === Shadow (light-tuned) === */
+  --shadow-1: 0 1px 3px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-2: 0 4px 16px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.05);
+  --shadow-3: 0 8px 32px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-glow-red: 0 0 0 1px rgba(201, 27, 33, 0.22), 0 0 20px rgba(201, 27, 33, 0.14);
+  --shadow-glow-red-soft: 0 0 16px rgba(201, 27, 33, 0.10);
+
+  /* === Back-compat aliases === */
+  --bg-primary: var(--surface-0);
+  --bg-secondary: var(--surface-1);
+  --bg-card: var(--surface-2);
+  --border: rgba(0, 0, 0, 0.09);
+  --accent-cyan: #0EA5E9;
+  --accent-cyan-dim: rgba(14, 165, 233, 0.12);
+  --accent-amber: var(--warning);
+  --accent-red: var(--brand-red);
+  --accent-green: var(--success);
+}
+
+/* =========================================================
+   .dark — restored dark tokens for explicitly-dark sections
+   (navbar, statusbar, footer, hero sphere card, etc.)
+   Any element with class="dark" and its children see these.
+   ========================================================= */
+.dark {
+  --surface-0: #0a0a0f;
+  --surface-1: #11111a;
+  --surface-2: #16161f;
+  --surface-3: #1e1e2a;
+  --surface-4: #25252f;
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #f5f5f7;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --text-disabled: #52525b;
+
+  --brand-red: #e0282e;
+  --brand-red-strong: #ff3d43;
+  --brand-red-glow: rgba(224, 40, 46, 0.45);
+  --brand-red-bg: rgba(224, 40, 46, 0.10);
+  --brand-silver: #c8ccd0;
+  --brand-silver-bright: #e8eaec;
+
+  --critical: #e0282e;
+  --warning: #f59e0b;
+  --success: #10b981;
+  --info: #7c8cff;
+
+  --sev-critical: #ff3d43;
+  --sev-high: #f59e0b;
+  --sev-medium: #ffd43b;
+  --sev-low: #6ee7b7;
+  --sev-info: #7c8cff;
+
   --shadow-1: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-2: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 4px 12px rgba(0, 0, 0, 0.5);
   --shadow-glow-red: 0 0 0 1px rgba(224, 40, 46, 0.4), 0 0 24px rgba(224, 40, 46, 0.2);
   --shadow-glow-red-soft: 0 0 24px rgba(224, 40, 46, 0.15);
 
-  /* === Back-compat aliases (legacy components) === */
   --bg-primary: var(--surface-0);
   --bg-secondary: var(--surface-1);
   --bg-card: var(--surface-2);
   --border: #1e1e2e;
   --accent-cyan: #00f0ff;
   --accent-cyan-dim: #00f0ff20;
-  --accent-amber: var(--warning);
-  --accent-red: var(--brand-red);
-  --accent-green: var(--success);
 }
 
 @theme inline {
-  /* Canonical tokens (use these going forward) */
+  /* Canonical tokens */
   --color-surface-0: var(--surface-0);
   --color-surface-1: var(--surface-1);
   --color-surface-2: var(--surface-2);
@@ -110,7 +174,7 @@
   --color-sev-low: var(--sev-low);
   --color-sev-info: var(--sev-info);
 
-  /* Legacy aliases (keep until full migration) */
+  /* Legacy aliases */
   --color-bg-primary: var(--bg-primary);
   --color-bg-secondary: var(--bg-secondary);
   --color-bg-card: var(--bg-card);
@@ -173,21 +237,38 @@ body {
 .glow-red {
   box-shadow: var(--shadow-glow-red);
 }
+
 .glow-red-text {
+  text-shadow: 0 0 24px rgba(201, 27, 33, 0.35);
+}
+.dark .glow-red-text {
   text-shadow: 0 0 24px rgba(224, 40, 46, 0.45);
 }
 
-/* === Glassmorphism (dark) === */
+/* === Molten gradient text utility === */
+.text-gradient-molten {
+  background: var(--gradient-molten);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* === Glassmorphism === */
 .glass {
-  background: rgba(22, 22, 31, 0.6);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgba(253, 253, 254, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--border-default);
+  box-shadow: var(--shadow-1);
+}
+.dark .glass {
+  background: rgba(22, 22, 31, 0.6);
+  box-shadow: none;
 }
 
 /* === Marquee === */
 @keyframes marquee {
-  0% { transform: translateX(0); }
+  0%   { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
 .animate-marquee {
@@ -196,7 +277,7 @@ body {
 
 /* === Pulse (severity dot) === */
 @keyframes pulse-ring {
-  0% { transform: scale(1); opacity: 0.7; }
+  0%   { transform: scale(1); opacity: 0.7; }
   100% { transform: scale(2.4); opacity: 0; }
 }
 .pulse-ring::before {
@@ -230,21 +311,24 @@ body {
 
 /* === Hero fallback gradient === */
 .hero-fallback {
-  background: radial-gradient(ellipse at center, rgba(224, 40, 46, 0.08) 0%, transparent 70%);
+  background: radial-gradient(ellipse at center, rgba(201, 27, 33, 0.06) 0%, transparent 70%);
   width: 100%;
   height: 100%;
+}
+.dark .hero-fallback {
+  background: radial-gradient(ellipse at center, rgba(224, 40, 46, 0.08) 0%, transparent 70%);
 }
 
 /* === Terminal cursor === */
 @keyframes blink {
   0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
+  50%      { opacity: 0; }
 }
 .cursor-blink {
   animation: blink 1s step-end infinite;
 }
 
-/* === Focus ring (one source of truth) === */
+/* === Focus ring === */
 .focus-ring:focus-visible {
   outline: none;
   box-shadow: 0 0 0 2px var(--surface-0), 0 0 0 4px var(--brand-red);
@@ -253,4 +337,16 @@ body {
 /* === Number tabular for data === */
 .tabular {
   font-variant-numeric: tabular-nums;
+}
+
+/* === Premium section tint (use on alternating sections) === */
+.section-tint {
+  background: linear-gradient(180deg, var(--surface-0) 0%, var(--surface-1) 50%, var(--surface-0) 100%);
+}
+
+/* === Molten accent line (decorative top-border for sections) === */
+.molten-rule {
+  height: 1px;
+  background: var(--gradient-molten);
+  opacity: 0.5;
 }
